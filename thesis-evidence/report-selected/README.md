@@ -1,5 +1,7 @@
 # Ảnh đề xuất theo mục báo cáo
 
+**[Đối chiếu 21 luồng với 46 ảnh của bản trước](FLOW-4.9.md)** · Dùng bảng này khi biên tập. Bộ dưới đây chỉ là ảnh chọn nhanh.
+
 Số thứ tự chỉ gợi ý thứ tự trình bày. Chú thích kế thừa từ manifest, cần kiểm tra nội dung trước khi đưa vào Word.
 
 
