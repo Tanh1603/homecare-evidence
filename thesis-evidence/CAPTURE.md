@@ -1,5 +1,7 @@
 # Danh sách chụp bổ sung
 
+Đọc thêm [21 mục rà soát theo luồng 4.9](report-selected/FLOW-4.9.md). Kiểm tra trùng nhiệm vụ trước khi chụp.
+
 Kiểm tra ảnh nguồn trước khi chụp. Dùng tài khoản demo, che dữ liệu riêng tư và không phát sinh giao dịch thật. Giữ nguyên ảnh cũ, lưu PNG mới cạnh phiếu. Chỉ đánh dấu DONE sau khi kiểm tra hình và bổ sung vào bảng đối chiếu.
 
 - [CAP-01 · Trang chủ và đăng nhập](01-web-desktop/guest/guest/CAP-01.md) — 01-web-desktop/guest
