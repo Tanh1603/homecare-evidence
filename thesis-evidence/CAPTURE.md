@@ -1,5 +1,7 @@
 # Danh sách chụp bổ sung
 
+**Ưu tiên [phiếu chụp lại sau cập nhật UI và Kubernetes](RECAPTURE.md).**
+
 Đọc thêm [21 mục rà soát theo luồng 4.9](report-selected/FLOW-4.9.md). Kiểm tra trùng nhiệm vụ trước khi chụp.
 
 Kiểm tra ảnh nguồn trước khi chụp. Dùng tài khoản demo, che dữ liệu riêng tư và không phát sinh giao dịch thật. Giữ nguyên ảnh cũ, lưu PNG mới cạnh phiếu. Chỉ đánh dấu DONE sau khi kiểm tra hình và bổ sung vào bảng đối chiếu.
