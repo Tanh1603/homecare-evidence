@@ -1,6 +1,6 @@
 # CAP-13 · Kết quả kiểm thử
 
-**TODO** · report-selected/chuong-5 · Báo cáo hoặc dashboard ở độ phân giải đọc được
+**DONE** · report-selected/chuong-5 · Báo cáo hoặc dashboard ở độ phân giải đọc được
 
 ## Thao tác
 
@@ -17,4 +17,18 @@ Chụp tổng PASS, FAIL, BLOCKED, ngày đo và commit. Wave 4 ghi 7 kịch b�
 - Ghi ngày, commit, môi trường, vai trò và mã giao dịch đã ẩn bớt nếu cần đối chiếu.
 - Nếu thiếu điều kiện, ghi BLOCKED và lý do. Nếu ảnh hiện có đủ, ghi đường dẫn và lý do sử dụng lại.
 
-**Kết quả** — chờ kiểm tra.
+**Kết quả (DONE)** — Đã tạo `CAP-13-01.png` (tổng hợp QA 4 repo: provider 158, commerce 86, ai-agent 170 PASS / 6 SKIP, web lint+vitest, mobile unit + probe P1.2 200/403/401) và `CAP-13-02.png` (đối chiếu đủ 9/9 dòng Live AI Eval + dataset 19 cases, không suy ra PASS từ COMPLETED).
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã tạo `CAP-13-01.png` (tổng hợp QA 4 repo: provider 158, commerce 86, ai-agent 170 PASS / 6 SKIP, web lint+vitest, mobile unit + probe P1.2 200/403/401) và `CAP-13-02.png` (đối chiếu đủ 9/9 dòng Live AI Eval + dataset 19 cases, không suy ra PASS từ COMPLETED).
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã tạo `CAP-13-01.png` (tổng hợp QA 4 repo: provider 158, commerce 86, ai-agent 170 PASS / 6 SKIP, web lint+vitest, mobile unit + probe P1.2 200/403/401) và `CAP-13-02.png` (đối chiếu đủ 9/9 dòng Live AI Eval + dataset 19 cases, không suy ra PASS từ COMPLETED).
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã tạo `CAP-13-01.png` (tổng hợp QA 4 repo: provider 158, commerce 86, ai-agent 170 PASS / 6 SKIP, web lint+vitest, mobile unit + probe P1.2 200/403/401) và `CAP-13-02.png` (đối chiếu đủ 9/9 dòng Live AI Eval + dataset 19 cases, không suy ra PASS từ COMPLETED).
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
