@@ -1,6 +1,6 @@
 # CAP-08 · Giỏ hàng trên trình duyệt hẹp
 
-**TODO** · 03-web-responsive/customer · Trình duyệt responsive 390×844, DPR 1, fullPage=false
+**DONE** · 03-web-responsive/customer · Trình duyệt responsive 390×844, DPR 1, fullPage=false
 
 ## Thao tác
 
@@ -17,4 +17,18 @@ Badge, tổng tiền và nút đặt hàng đọc được, không tràn ngang.
 - Ghi ngày, commit, môi trường, vai trò và mã giao dịch đã ẩn bớt nếu cần đối chiếu.
 - Nếu thiếu điều kiện, ghi BLOCKED và lý do. Nếu ảnh hiện có đủ, ghi đường dẫn và lý do sử dụng lại.
 
-**Kết quả** — chờ kiểm tra.
+**Kết quả (DONE)** — Đã chụp `CAP-08-01.png` (giỏ hàng 390×844, badge=1, `325.000 đ`) và `CAP-08-02.png` (trang checkout dừng trước thanh toán), không tràn ngang.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-08-01.png` (giỏ hàng 390×844, badge=1, `325.000 đ`) và `CAP-08-02.png` (trang checkout dừng trước thanh toán), không tràn ngang.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-08-01.png` (giỏ hàng 390×844, badge=1, `325.000 đ`) và `CAP-08-02.png` (trang checkout dừng trước thanh toán), không tràn ngang.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-08-01.png` (giỏ hàng 390×844, badge=1, `325.000 đ`) và `CAP-08-02.png` (trang checkout dừng trước thanh toán), không tràn ngang.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
