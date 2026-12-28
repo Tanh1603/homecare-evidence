@@ -1,0 +1,230 @@
+{
+  "capturedAt": "2026-12-23T03:26:02.520Z",
+  "entries": [
+    {
+      "path": "01/1a_01_Org.png",
+      "role": "Org",
+      "status": "BLOCKED",
+      "note": "Missing source: c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\flows\\01-org-onboarding\\01a_Register_Org_Form.png"
+    },
+    {
+      "path": "01/1a_02_Org.png",
+      "role": "Org",
+      "status": "BLOCKED",
+      "note": "Missing source: c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\flows\\01-org-onboarding\\01b_Org_Status_After_Submit.png"
+    },
+    {
+      "path": "01/1a_03_Admin.png",
+      "role": "Admin",
+      "status": "BLOCKED",
+      "note": "Missing source: c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\flows\\01-org-onboarding\\01c_Admin_Organizations_Pending.png"
+    },
+    {
+      "path": "01/1a_04_Admin.png",
+      "role": "Admin",
+      "status": "BLOCKED",
+      "note": "Missing source: c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\flows\\01-org-onboarding\\01d_Admin_Organizations_Approved.png"
+    },
+    {
+      "path": "01/1a_05_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org",
+      "bytes": 127249,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:24:49.048Z",
+      "note": "Không gian Org Portal sau khi tổ chức mới được kích hoạt (APPROVED)"
+    },
+    {
+      "path": "01/1b_02_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/workforce",
+      "bytes": 204747,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:24:55.705Z",
+      "note": "Danh sách KTV đã liên kết và chuyên môn"
+    },
+    {
+      "path": "01/1b_05_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/workforce",
+      "bytes": 204544,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:24:56.186Z",
+      "note": "Lịch làm việc tuần đã lưu trên lưới trực"
+    },
+    {
+      "path": "01/1b_01_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/workforce",
+      "bytes": 195192,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:24:57.819Z",
+      "note": "Form drawer Thêm kỹ thuật viên"
+    },
+    {
+      "path": "01/1b_04_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/workforce?techId=9f0d28bb-5984-42fd-adb5-1c6435e7fd5e",
+      "bytes": 244058,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:24:59.850Z",
+      "note": "Chọn ngày và khung giờ làm việc KTV"
+    },
+    {
+      "path": "01/1c_05_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 244390,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:03.433Z",
+      "note": "Trạng thái công khai của các gói dịch vụ FIXED & QUOTE_REQUIRED"
+    },
+    {
+      "path": "01/1c_01_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 289356,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:05.405Z",
+      "note": "Drawer tạo dịch vụ — chọn danh mục dịch vụ"
+    },
+    {
+      "path": "05/5a_03_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 289356,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:05.724Z",
+      "note": "Danh mục dịch vụ động lấy từ Admin API khi tạo dịch vụ"
+    },
+    {
+      "path": "01/1c_02_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 295815,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:08.495Z",
+      "note": "Gói dịch vụ FIXED — giá và thời lượng dự kiến"
+    },
+    {
+      "path": "01/1c_04_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 276583,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:10.281Z",
+      "note": "Phạm vi phục vụ & khu vực của dịch vụ"
+    },
+    {
+      "path": "01/1c_03_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/services",
+      "bytes": 291983,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:13.006Z",
+      "note": "Gói dịch vụ QUOTE_REQUIRED — phí kiểm tra & khảo sát"
+    },
+    {
+      "path": "02/2b_04_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/operations",
+      "bytes": 245663,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:16.832Z",
+      "note": "Danh sách yêu cầu & vận hành dịch vụ trên Org Portal"
+    },
+    {
+      "path": "02/2b_05_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/operations",
+      "bytes": 245885,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:18.813Z",
+      "note": "Chi tiết ca vận hành / báo giá"
+    },
+    {
+      "path": "02/2c_01_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/dispatch",
+      "bytes": 103053,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:21.328Z",
+      "note": "Bảng điều phối công việc — đơn chờ phân công"
+    },
+    {
+      "path": "04/4a_01_Org.png",
+      "role": "Org",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/org/commerce",
+      "bytes": 212656,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:24.079Z",
+      "note": "Danh sách sản phẩm & giá bán trên Org Commerce"
+    },
+    {
+      "path": "05/5a_01_Admin.png",
+      "role": "Admin",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/admin/catalog",
+      "bytes": 252661,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:34.225Z",
+      "note": "Danh sách 16 danh mục dịch vụ đã tải đầy đủ"
+    },
+    {
+      "path": "05/5b_01_Admin.png",
+      "role": "Admin",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/admin/organizations",
+      "bytes": 212314,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:38.531Z",
+      "note": "Danh sách tổ chức đối tác theo trạng thái"
+    },
+    {
+      "path": "05/5b_02_Admin.png",
+      "role": "Admin",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/admin/organizations/886521ea-ddc5-4eda-afad-5b071dc0a052",
+      "bytes": 139626,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:44.541Z",
+      "note": "Hồ sơ chi tiết tổ chức được giám sát"
+    },
+    {
+      "path": "05/5b_03_Admin.png",
+      "role": "Admin",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/admin/reviews",
+      "bytes": 140535,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:25:59.952Z",
+      "note": "Danh sách đánh giá kiểm duyệt trên Admin Portal"
+    },
+    {
+      "path": "05/5c_03_Admin.png",
+      "role": "Admin",
+      "status": "CAPTURED",
+      "url": "http://localhost:3000/admin/disputes",
+      "bytes": 88101,
+      "loadErr": 0,
+      "capturedAt": "2026-12-23T03:26:02.343Z",
+      "note": "Danh sách tranh chấp & khiếu nại trên Admin Portal"
+    }
+  ],
+  "httpErrors": []
+}

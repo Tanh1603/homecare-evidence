@@ -1,0 +1,113 @@
+﻿Section,FigureNumber,SubFigure,SourceImage,Role,Caption,Status,Notes
+4.5,4.1,(d),02/2a_06_Customer.png,Customer,"Dịch vụ, thiết bị và lịch đặt trên ứng dụng Customer",IMPORTED,Nguồn 4.9.2.a. Minh họa trạng thái quan sát được trên DEV.
+4.6,4.3,,05/5a_01_Admin.png,Admin,Giám sát dịch vụ và giá tham chiếu trên cổng quản trị,IMPORTED,Nguồn 4.9.5.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.a,4.6,,01/1a_01_Org.png,Org,Thông tin đăng ký của tổ chức,IMPORTED,Nguồn 4.9.1.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.a,4.7,,01/1a_03_Admin.png,Admin,Hồ sơ chờ phê duyệt trên cổng quản trị,IMPORTED,Nguồn 4.9.1.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.a,4.8,,01/1a_04_Admin.png,Admin,Trạng thái hồ sơ sau khi được phê duyệt,IMPORTED,Nguồn 4.9.1.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.b,4.9,,01/1b_03_Org.png,Org,Chuyên môn và kinh nghiệm của kỹ thuật viên,IMPORTED,Nguồn 4.9.1.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.b,4.10,,01/1b_05_Org.png,Org,Phân bố ca làm việc theo tuần,IMPORTED,Nguồn 4.9.1.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.c,4.11,,01/1c_02_Org.png,Org,Nội dung và phạm vi công việc của gói dịch vụ,IMPORTED,Nguồn 4.9.1.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.c,4.12,,01/1c_04_Org.png,Org,"Thiết lập giá, thời lượng và địa bàn phục vụ",IMPORTED,Nguồn 4.9.1.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.1.c,4.13,,01/1c_05_Org.png,Org,Các gói giá cố định và gói cần báo giá,IMPORTED,Nguồn 4.9.1.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.a,4.14,,02/2d_01_Customer.png,Customer,Chi phí và tình trạng phân công trên đơn giá cố định,IMPORTED,Nguồn 4.9.2.d. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.a,4.15,(a) Thông báo quá hạn,02/2d_03_Customer.png,Customer,Đổi lịch khi chưa có kỹ thuật viên thay thế,IMPORTED,Nguồn 4.9.2.d. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.a,4.15,(b) Chọn khung giờ khác,03/3b_01_Customer.png,Customer,Đổi lịch khi chưa có kỹ thuật viên thay thế,IMPORTED,Nguồn 4.9.3.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.b,4.16,(a) Kết quả tra cứu,02/2b_01_Customer.png,Customer,Dịch vụ cần khảo sát trước khi báo giá,IMPORTED,Nguồn 4.9.2.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.b,4.16,(b) Phí khảo sát,02/2b_02_Customer.png,Customer,Dịch vụ cần khảo sát trước khi báo giá,IMPORTED,Nguồn 4.9.2.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.b,4.17,,02/2b_05_Org.png,Org,Theo dõi yêu cầu dịch vụ tại tổ chức,IMPORTED,Nguồn 4.9.2.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.b,4.18,,02/2b_08_Customer.png,Customer,Đơn dịch vụ sau bước báo giá,IMPORTED,Nguồn 4.9.2.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.c,4.19,,02/2c_05_Tech.png,Tech,Nhiệm vụ được phân công trên ứng dụng Technician,IMPORTED,Nguồn 4.9.2.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.c,4.20,,02/2b_03_Customer.png,Customer,Tiến độ thi công từ góc nhìn khách hàng,IMPORTED,Nguồn 4.9.2.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.d,4.21,,02/2d_05_Customer.png,Customer,Kết quả nghiệm thu và báo giá phát sinh,IMPORTED,Nguồn 4.9.2.d. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.d,4.22,,02/2c_08_Tech.png,Tech,Tra cứu công việc đã hoàn tất,IMPORTED,Nguồn 4.9.2.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.2.d,4.23,,05/5b_03_Admin.png,Admin,Đánh giá của khách hàng trên cổng quản trị,IMPORTED,Nguồn 4.9.5.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.3.a,4.24,,03/3a_02_Customer.png,Customer,Quản lý thiết bị theo hộ gia đình,IMPORTED,Nguồn 4.9.3.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.3.b,4.25,(a) Thông tin nhận diện,03/3a_04_Customer.png,Customer,Hồ sơ và nhật ký chăm sóc máy lạnh,IMPORTED,Nguồn 4.9.3.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.3.b,4.25,(b) Các lần chăm sóc,03/3b_03_Customer.png,Customer,Hồ sơ và nhật ký chăm sóc máy lạnh,IMPORTED,Nguồn 4.9.3.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.3.c,4.26,,03/3c_02_Customer.png,Customer,Chu kỳ bảo dưỡng và thời điểm nhắc trước,IMPORTED,Nguồn 4.9.3.c. Minh họa trạng thái quan sát được trên DEV.
+4.9.4.a,4.27,,04/4a_02_Org.png,Org,Giá bán và tồn kho theo sản phẩm,IMPORTED,Nguồn 4.9.4.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.4.a,4.28,,04/4a_03_Org.png,Org,Điều chỉnh số lượng tồn kho,IMPORTED,Nguồn 4.9.4.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.4.b,4.29,,04/4b_03_Customer.png,Customer,Lựa chọn trả tiền khi nhận hàng,IMPORTED,Nguồn 4.9.4.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.4.b,4.30,(a) Chọn VNPAY,04/4b_05_Customer.png,Customer,Chuyển từ giỏ hàng sang cổng VNPAY,IMPORTED,"Nguồn 4.9.4.b. Mở Sandbox, chưa xác minh IPN."
+4.9.4.b,4.30,(b) Phương thức thanh toán,04/4b_06_Customer.png,Customer,Chuyển từ giỏ hàng sang cổng VNPAY,IMPORTED,"Nguồn 4.9.4.b. Mở Sandbox, chưa xác minh IPN."
+4.9.4.c,4.31,,04/4d_02_Customer.png,Customer,Chi tiết đơn đã giao có phí lắp đặt,IMPORTED,"Nguồn 4.9.4.d. Đơn đã giao, có phí lắp đặt. Không xác nhận chuỗi giao dịch xuyên ứng dụng."
+4.9.4.c,4.32,,02/2c_07_Tech.png,Tech,Biên bản lắp đặt máy lọc nước trên ứng dụng Technician,IMPORTED,"Nguồn 4.9.2.c. Biên bản KAD-D66, không hiển thị mã đơn hàng."
+4.9.4.c,4.33,,04/4c_08_Customer.png,Customer,Trạng thái lắp đặt và bảo hành của máy lọc nước,IMPORTED,"Nguồn 4.9.4.c. Hồ sơ cùng model, chưa đủ khóa đối chiếu."
+4.9.4.d,4.34,(a) Đơn đã giao,04/4d_08_Customer.png,Customer,Thông tin sau giao hàng và biểu mẫu hoàn tiền,IMPORTED,Nguồn 4.9.4.d. Hai tình huống độc lập.
+4.9.4.d,4.34,(b) Biểu mẫu yêu cầu,04/4d_03_Customer.png,Customer,Thông tin sau giao hàng và biểu mẫu hoàn tiền,IMPORTED,Nguồn 4.9.4.d. Hai tình huống độc lập.
+4.9.4.d,4.35,,04/4d_07_Org.png,Org,Kết quả xử lý yêu cầu hoàn tiền tại tổ chức,IMPORTED,Nguồn 4.9.4.d. Minh họa trạng thái quan sát được trên DEV.
+4.9.5.a,4.36,,05/5a_02_Admin.png,Admin,Trạng thái và quy tắc của danh mục dịch vụ,IMPORTED,Nguồn 4.9.5.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.5.b,4.37,,05/5b_04_Admin.png,Admin,Quyết định kiểm duyệt và trạng thái hiển thị,IMPORTED,Nguồn 4.9.5.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.5.c,4.38,,05/5c_03_Admin.png,Admin,Hồ sơ tranh chấp mới gửi trên cổng quản trị,IMPORTED,"Nguồn 4.9.5.c. Tiếp nhận, chưa có quyết định cuối cùng."
+4.9.6.a,4.39,(a) Hạn bảo hành,06/6a_01_AI.png,AI,Tra cứu bảo hành và lịch hẹn trong hội thoại,IMPORTED,Nguồn 4.9.6.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.6.a,4.39,(b) Chi tiết lịch hẹn,06/6a_04_AI.png,AI,Tra cứu bảo hành và lịch hẹn trong hội thoại,IMPORTED,Nguồn 4.9.6.a. Minh họa trạng thái quan sát được trên DEV.
+4.9.6.b,4.40,(a) Nhu cầu vệ sinh máy lạnh,06/6b_01_AI.png,AI,Từ nhu cầu của khách hàng đến thẻ dịch vụ,IMPORTED,Nguồn 4.9.6.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.6.b,4.40,(b) Gói dịch vụ được đề xuất,06/6b_03_AI.png,AI,Từ nhu cầu của khách hàng đến thẻ dịch vụ,IMPORTED,Nguồn 4.9.6.b. Minh họa trạng thái quan sát được trên DEV.
+4.9.6.c,4.41,(a) Gói dịch vụ và thời gian,06/6c_02_Customer.png,Customer,Thông tin trên biểu mẫu đặt lịch sau khi chuyển từ hội thoại,IMPORTED,Nguồn 4.9.6.c. Trước khi gửi đơn.
+4.9.6.c,4.41,(b) Thiết bị và chi phí,06/6c_03_Customer.png,Customer,Thông tin trên biểu mẫu đặt lịch sau khi chuyển từ hội thoại,IMPORTED,Nguồn 4.9.6.c. Trước khi gửi đơn.
+4.9.6.d,4.42,(a) Chu kỳ khách đề nghị,06/6d_01_AI.png,AI,Yêu cầu nhắc bảo dưỡng và lựa chọn thiết bị,IMPORTED,Nguồn 4.9.6.d. Chưa có bằng chứng ghi lịch.
+4.9.6.d,4.42,(b) Các hồ sơ có thể mở,06/6d_02_AI.png,AI,Yêu cầu nhắc bảo dưỡng và lựa chọn thiết bị,IMPORTED,Nguồn 4.9.6.d. Chưa có bằng chứng ghi lịch.
+4.9.1.a,,,01/1a_02_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.a,,,01/1a_05_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.b,,,01/1b_01_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.b,,,01/1b_02_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.b,,,01/1b_04_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.b,,,01/1b_06_Tech.png,Tech,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.c,,,01/1c_01_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.c,,,01/1c_03_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.1.c,,,01/1c_06_Customer.png,Customer,,EXCLUDED,"Màn hình chào AI, không phải danh sách gói"
+4.9.2.a,,,02/2a_01_Customer.png,Customer,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.2.a,,,02/2a_02_Customer.png,Customer,,EXCLUDED,Thiếu ảnh dịch vụ
+4.9.2.a,,,02/2a_03_Customer.png,Customer,,EXCLUDED,Không có địa chỉ hay thời gian trong ảnh
+4.9.2.a,,,02/2a_04_Customer.png,Customer,,EXCLUDED,Trùng ảnh 02/2a_03_Customer.png
+4.9.2.a,,,02/2a_05_Customer.png,Customer,,EXCLUDED,Chỉ có chi tiết dịch vụ
+4.9.2.b,,,02/2b_04_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.2.b,,,02/2b_06_Org.png,Org,,EXCLUDED,Trùng ảnh 02/2b_04_Org.png
+4.9.2.b,,,02/2b_07_Customer.png,Customer,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.2.c,,,02/2c_01_Org.png,Org,,EXCLUDED,Lịch chưa có ca phân công
+4.9.2.c,,,02/2c_02_Org.png,Org,,EXCLUDED,Trùng ảnh 02/2c_01_Org.png
+4.9.2.c,,,02/2c_03_Org.png,Org,,EXCLUDED,Trùng ảnh 02/2c_01_Org.png
+4.9.2.c,,,02/2c_04_Tech.png,Tech,,EXCLUDED,Đang tải dữ liệu
+4.9.2.c,,,02/2c_06_Tech.png,Tech,,EXCLUDED,Trùng ảnh 02/2c_05_Tech.png
+4.9.2.d,,,02/2d_02_Customer.png,Customer,,EXCLUDED,Cùng lịch với ảnh Hoạt động
+4.9.2.d,,,02/2d_04_Customer.png,Customer,,EXCLUDED,"Lỗi thiếu người thay thế, không phải đánh giá"
+4.9.3.a,,,03/3a_01_Customer.png,Customer,,EXCLUDED,Trùng nội dung Hình 4.1c
+4.9.3.a,,,03/3a_03_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3a_01_Customer.png
+4.9.3.b,,,03/3b_02_Customer.png,Customer,,EXCLUDED,"Danh sách linh kiện, không phải lịch sử"
+4.9.3.b,,,03/3b_04_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3a_04_Customer.png
+4.9.3.c,,,03/3c_01_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3a_01_Customer.png
+4.9.3.c,,,03/3c_03_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3b_02_Customer.png
+4.9.3.c,,,03/3c_04_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3b_02_Customer.png
+4.9.4.a,,,04/4a_01_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.4.a,,,04/4a_04_Customer.png,Customer,,EXCLUDED,Danh sách dịch vụ
+4.9.4.b,,,04/4b_01_Customer.png,Customer,,EXCLUDED,Danh sách dịch vụ
+4.9.4.b,,,04/4b_02_Customer.png,Customer,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.4.b,,,04/4b_04_Customer.png,Customer,,EXCLUDED,Trùng ảnh 02/2a_06_Customer.png
+4.9.4.b,,,04/4b_07_Customer.png,Customer,,EXCLUDED,Chưa đối chiếu mã đơn và IPN
+4.9.4.c,,,04/4c_01_Customer.png,Customer,,EXCLUDED,Gói lắp đặt không phù hợp sản phẩm
+4.9.4.c,,,04/4c_02_Customer.png,Customer,,EXCLUDED,Dịch vụ máy giặt đi kèm máy lọc nước
+4.9.4.c,,,04/4c_03_Customer.png,Customer,,EXCLUDED,Thiếu đối chiếu thanh toán
+4.9.4.c,,,04/4c_04_Customer.png,Customer,,EXCLUDED,Dịch vụ máy giặt
+4.9.4.c,,,04/4c_05_Org.png,Org,,EXCLUDED,Không có người phù hợp
+4.9.4.c,,,04/4c_06_Tech.png,Tech,,EXCLUDED,"Danh sách công việc, thiếu đối chiếu đơn"
+4.9.4.c,,,04/4c_07_Customer.png,Customer,,EXCLUDED,Tên dịch vụ khác kết quả lắp đặt
+4.9.4.d,,,04/4d_01_Org.png,Org,,EXCLUDED,Trùng ảnh 04/4a_01_Org.png
+4.9.4.d,,,04/4d_04_Org.png,Org,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.4.d,,,04/4d_05_Org.png,Org,,EXCLUDED,Trùng ảnh 04/4d_04_Org.png
+4.9.4.d,,,04/4d_06_Org.png,Org,,EXCLUDED,Trùng ảnh 04/4d_04_Org.png
+4.9.5.a,,,05/5a_03_Org.png,Org,,EXCLUDED,Trùng ảnh 01/1c_01_Org.png
+4.9.5.b,,,05/5b_01_Admin.png,Admin,,EXCLUDED,Trùng ảnh 01/1a_04_Admin.png
+4.9.5.b,,,05/5b_02_Admin.png,Admin,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.5.c,,,05/5c_01_Customer.png,Customer,,EXCLUDED,Không phải hồ sơ tranh chấp
+4.9.5.c,,,05/5c_02_Customer.png,Customer,,EXCLUDED,Đơn đã nghiệm thu
+4.9.5.c,,,05/5c_04_Admin.png,Admin,,EXCLUDED,"Đang tải và chờ đối tác phản hồi, chưa có quyết định cuối cùng"
+4.9.5.c,,,05/5c_05_Customer.png,Customer,,EXCLUDED,Không hiển thị quyết định
+4.9.6.a,,,06/6a_02_AI.png,AI,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.6.a,,,06/6a_03_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3a_01_Customer.png
+4.9.6.a,,,06/6a_05_Customer.png,Customer,,EXCLUDED,Trùng ảnh 02/2a_06_Customer.png
+4.9.6.b,,,06/6b_02_AI.png,AI,,EXCLUDED,Không bổ sung trạng thái hoặc chưa đủ căn cứ gắn với ví dụ
+4.9.6.c,,,06/6c_01_AI.png,AI,,EXCLUDED,Trùng ảnh 06/6b_03_AI.png
+4.9.6.c,,,06/6c_04_Customer.png,Customer,,EXCLUDED,Tên gói khác thẻ AI
+4.9.6.d,,,06/6d_03_AI.png,AI,,EXCLUDED,Trùng ảnh 06/6d_02_AI.png
+4.9.6.d,,,06/6d_04_AI.png,AI,,EXCLUDED,"Yêu cầu tắt nhắc, không phải xác nhận tạo lịch"
+4.9.6.d,,,06/6d_05_Customer.png,Customer,,EXCLUDED,Trùng ảnh 03/3b_02_Customer.png
