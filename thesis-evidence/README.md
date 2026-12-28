@@ -11,7 +11,7 @@
 
 166 đường dẫn nguồn tương ứng 145 nội dung PNG riêng biệt. Giữ cả các bước trùng để truy vết. Các bản trong report-selected dùng lại cùng Git blob, không tính thêm vào số ảnh. Không thay đổi ảnh hoặc tài liệu cũ.
 
-**Chương 4** có 28 ảnh đề xuất theo nghiệp vụ, tách nền tảng trong từng mục. Ảnh 01f dài cần chụp lại trước khi đưa vào nội dung chính. Chương 5 chứa báo cáo AI và yêu cầu chụp QA, hiệu năng. Hai ảnh responsive dành cho phụ lục.
+**Chương 4** có 28 ảnh chọn nhanh và [46 ảnh từ lần biên tập trước, theo 21 luồng](report-selected/FLOW-4.9.md). Bộ chọn nhanh được chia theo nghiệp vụ, tách nền tảng trong từng mục. Ảnh 01f dài cần chụp lại trước khi đưa vào nội dung chính. Chương 5 chứa báo cáo AI và yêu cầu chụp QA, hiệu năng. Hai ảnh responsive dành cho phụ lục.
 
 Phân loại dựa trên tên nguồn, manifest và kích thước PNG. Customer gồm màn công khai chưa xác nhận phiên Guest. Ảnh VNPAY thuộc luồng Customer, không chứng minh IPN. Không coi tên file là kết quả nghiệm thu. Các thư mục chỉ có phiếu Markdown đang chờ ảnh.
 
