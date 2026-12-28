@@ -1,6 +1,6 @@
 # CAP-05 · Kết quả đặt lịch trong chat
 
-**TODO** · 01-web-desktop/customer · Web Desktop 1440×900, zoom 100%, fullPage=false
+**DONE** · 01-web-desktop/customer · Web Desktop 1440×900, zoom 100%, fullPage=false
 
 ## Thao tác
 
@@ -17,4 +17,18 @@ Thẻ kết quả có mã lịch trong chat, sau đó cùng mã ở danh sách. 
 - Ghi ngày, commit, môi trường, vai trò và mã giao dịch đã ẩn bớt nếu cần đối chiếu.
 - Nếu thiếu điều kiện, ghi BLOCKED và lý do. Nếu ảnh hiện có đủ, ghi đường dẫn và lý do sử dụng lại.
 
-**Kết quả** — chờ kiểm tra.
+**Kết quả (DONE)** — Đã chụp `CAP-05-01.png` (thẻ xác nhận `Đặt lịch thành công`, mã `6A2314A3`, `30/12/2026 · 09:00–10:00`, `180.000 đ` ngay trong AI Chat) và `CAP-05-02.png` (cùng mã `6a2314a3` ở đầu danh sách `/bookings`). Ghi nhận lỗi nhỏ: badge trạng thái trong thẻ chat còn hiển thị enum `ASSIGNED` thay vì `Đã điều phối`.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-05-01.png` (thẻ xác nhận `Đặt lịch thành công`, mã `6A2314A3`, `30/12/2026 · 09:00–10:00`, `180.000 đ` ngay trong AI Chat) và `CAP-05-02.png` (cùng mã `6a2314a3` ở đầu danh sách `/bookings`). Ghi nhận lỗi nhỏ: badge trạng thái trong thẻ chat còn hiển thị enum `ASSIGNED` thay vì `Đã điều phối`.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-05-01.png` (thẻ xác nhận `Đặt lịch thành công`, mã `6A2314A3`, `30/12/2026 · 09:00–10:00`, `180.000 đ` ngay trong AI Chat) và `CAP-05-02.png` (cùng mã `6a2314a3` ở đầu danh sách `/bookings`). Ghi nhận lỗi nhỏ: badge trạng thái trong thẻ chat còn hiển thị enum `ASSIGNED` thay vì `Đã điều phối`.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
+
+**Kết quả (DONE)** — Đã chụp `CAP-05-01.png` (thẻ xác nhận `Đặt lịch thành công`, mã `6A2314A3`, `30/12/2026 · 09:00–10:00`, `180.000 đ` ngay trong AI Chat) và `CAP-05-02.png` (cùng mã `6a2314a3` ở đầu danh sách `/bookings`). Ghi nhận lỗi nhỏ: badge trạng thái trong thẻ chat còn hiển thị enum `ASSIGNED` thay vì `Đã điều phối`.
+
+- Ngày: 2026-12-28 · Branch: `fix/install-category-and-ai-image-privacy` (từ `develop`: api=`97402f2`, ai=`383d6ac`, web=`c63bcb6`, mobile=`d766666`) · Môi trường: local k3d + Docker AI Agent + Next.js 16 + Android API 37.
