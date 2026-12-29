@@ -56,7 +56,11 @@
   - `74dd6bdc-...`: `AC_REPAIR_INSTALL=0`, `WATER_PURIFIER_SERVICE=3`
 - **Xác minh live `J20` optimistic lock:** `PATCH /api/v1/cart/items/{id}` với `expectedVersion=999999` (current=`21`) trả **`409 CART_VERSION_CONFLICT`**.
 - **Baseline lịch sử (2026-12-21, DEV local `8080`):** `docs/QA/results/load-test-2026-12-21.json` (`10 VUs: 170.42 RPS, p95 121.12ms`, `25 VUs: 201.88 RPS, p95 404.18ms`, `50 VUs: 191.20 RPS, p95 848.54ms`, `0% errors`).
-- **QA56:** Không chạy lại toàn bộ 56 ca E2E live trong phiên này; tách bạch hoàn toàn với số ca J01–J20 và unit test.
+- **Maestro E2E trên `emulator-5554` (`Medium_Phone_API_37.0`, Maestro `2.14.0`, lưu tại `docs/QA/results/maestro-run-2026-12-29.json`):** **`10/10 PASS`**
+  - Customer (`7/7 PASS`): `ai-assistant.yaml` (đã sửa placeholder thành `"Mô tả thiết bị, mã lỗi hoặc đính kèm ảnh..."`), `booking-without-device.yaml`, `booking-service.yaml`, `checkout-product.yaml`, `checkout-installation.yaml`, `accept-booking.yaml`, `review-service.yaml`.
+  - Technician (`3/3 PASS`): `accept-job.yaml`, `start-job.yaml`, `complete-job.yaml`.
+  - Lưu ý Windows: truyền `-e EVIDENCE_DIR=build/maestro-ev` (đường dẫn tương đối dấu `/`) để `takeScreenshot` hoạt động ổn định.
+- **QA56:** Bộ Maestro Android `10/10 PASS` (tách biệt với số ca `J01–J20` và unit test; chưa chạy lại script orchestrator QA56 đầy đủ 56 ca).
 
 ## 4. Lỗi / việc cần xử lý theo repo
 
