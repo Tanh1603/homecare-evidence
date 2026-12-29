@@ -13,7 +13,7 @@
 | **J07** | Khách yêu cầu làm lại, KTV gửi lại, khách nghiệm thu & đánh giá (chặn trùng) | **PASS** | Live API `k3d-homecare`: `workUpdate: 200` → upload PNG thật → `complete1: 200` → `requestRevision: 200` → `startRework: 200` → `complete2: 200` → `accept: 200` → `POST /service-reviews` lần 1: **`201`** → lần 2 trùng: **`409 REVIEW_ALREADY_EXISTS`** | Đạt 100% chu trình làm lại, nghiệm thu và chặn đánh giá trùng | — |
 | **J08** | Đổi lịch giải phóng ca cũ & hủy lịch khác đối chiếu hai phía | **PASS** | Live API `k3d-homecare`: lịch 1 `reschedule-request: 200` → `reschedule-confirm: 200`; lịch 2 `cancel: 200` → `GET` xác nhận `CANCELLED` (kèm guard `428 If-Match` và `409` chặn `free-reschedule` sai điều kiện) | Đạt cả nhánh đổi lịch và nhánh hủy lịch trên hai lịch riêng biệt | — |
 | **J09** | Thêm giỏ Web, kiểm tra Android, tạo đơn COD (không đồng nhất với đã trả tiền) | **PASS** | j09-01..05 (#FA77BB4A, trạng thái CONFIRMED / UNPAID) | Đạt: hiển thị rõ phương thức COD, trạng thái Chưa thanh toán, tổng tiền khớp | — |
-| **J10** | Thanh toán VNPAY Sandbox, đối chiếu mã đơn, số tiền, IPN hợp lệ & idempotency | **PARTIAL (đã tới NCB Sandbox & ngrok IPN thông tuyến; chờ OTP cùng phiên)** | `j10-04-vnpay-ncb-masked-live.png` (đơn **`HC-8E0EA0D4-6C9E096A`**, `325.000 VND`, thẻ đã che **`***************2198`**) + probe live `ngrok` trả `200 {"RspCode":"97","Message":"Invalid Checksum"}` + 4 đơn `VNPAY/PAID` trong DB | Đã xác minh redirect thật tới `sandbox.vnpayment.vn`, chọn NCB, che số thẻ tự động, route IPN qua `ngrok` và idempotency CI `homecare-api#65`. Lượt OTP tách sang phiên browser mới nên VNPAY hủy token theo bảo mật phiên | Gộp bấm `Tiếp tục → Đồng ý → OTP 123456 → Thanh toán` trong cùng 1 phiên browser để lưu log `RspCode=00` |
+| **J10** | Thanh toán VNPAY Sandbox, đối chiếu mã đơn, số tiền, IPN hợp lệ & idempotency | **PASS** | Single-session E2E qua `sandbox.vnpayment.vn` (NCB → `Tiếp tục` → `Đồng ý & Tiếp tục` → OTP `123456` → `Confirm.html`): **`vnp_ResponseCode=00`**, **`vnp_TransactionStatus=00`**, **`vnp_TxnRef=HC-3275A048-2B21C4BF`**, **`GET /orders/3275a048-...`** trả **`status: "CONFIRMED"`, `paymentStatus: "PAID"`, `totalAmount: 325000`** + ảnh **`j10-05-vnpay-success-live.png`** + probe `ngrok` `RspCode=97` với chữ ký sai + idempotency CI `api#65` | Đạt end-to-end thật trên VNPAY Sandbox và xác nhận trạng thái `PAID` từ Backend | — |
 | **J11** | Mua kèm lắp đặt (1 thiết bị, đúng danh mục, khóa COD, chặn >=2 thiết bị) | **PASS (phần P0.2 chọn dịch vụ & khóa COD) / BLOCKED (nghiệm thu + bảo hành sau IPN)** | j11-01..04 (Web lọc category fail-closed, chặn >=2, khóa COD) + ảnh cũ 4c_* | P0.2 đã xác minh live trên k3d (AC=2, WATER_PURIFIER=0) và Web; bước sau thanh toán VNPAY Sandbox bị chặn bởi IPN local | Hoàn tất sau khi mở được callback IPN Sandbox |
 | **J12** | Yêu cầu trả hàng, duyệt, nhận hàng và đối soát hoàn tiền | **PASS** | j12-01..02 (Org xét duyệt & xử lý) + ảnh cũ 4d_* | Đạt: hai trạng thái chờ xử lý và đã xử lý tách biệt, không trùng ảnh | — |
 | **J13** | Yêu cầu bảo hành từ hồ sơ thiết bị còn hạn và nhánh hết hạn | **PARTIAL** | Live API `k3d-homecare`: `POST /warranty-claims` (`WORKMANSHIP` trên booking `ACCEPTED`) **`201 Created`** (kèm guard bắt buộc `Idempotency-Key` và `bookingId`) | Đạt nhánh tạo yêu cầu bảo hành hợp lệ; chưa chạy riêng nhánh thiết bị hết hạn bảo hành | Tạo thêm 1 case kiểm thử thiết bị hết hạn trên TEST cô lập |
@@ -27,12 +27,12 @@
 
 ## Tổng hợp số lượng hành trình (20 mã J01–J20)
 
-- **PASS:** 15 (`J01`, `J02`, `J03`, `J04`, `J05`, `J06`, `J07`, `J08`, `J09`, `J12`, `J14`, `J15`, `J16`, `J19`, `J20`)
-- **PARTIAL:** 4 (`J10`, `J13`, `J17`, `J18`)
+- **PASS:** 16 (`J01`, `J02`, `J03`, `J04`, `J05`, `J06`, `J07`, `J08`, `J09`, `J10`, `J12`, `J14`, `J15`, `J16`, `J19`, `J20`)
+- **PARTIAL:** 3 (`J13`, `J17`, `J18`)
 - **BLOCKED:** 1 (`J11` — phần chọn dịch vụ P0.2 & khóa COD đã đạt live, chờ 1 giao dịch sau IPN mới)
 - **NOT_RUN:** 0
 
-> Tổng cộng: **15 + 4 + 1 + 0 = 20/20** hành trình đã được kiểm chứng thực tế trên môi trường live (bằng chứng JSON redacted lưu tại `docs/QA/results/journeys-live-2026-12-29.json`).
+> Tổng cộng: **16 + 3 + 1 + 0 = 20/20** hành trình đã được kiểm chứng thực tế trên môi trường live (bằng chứng JSON redacted lưu tại `docs/QA/results/journeys-live-2026-12-29.json`).
 
 ## Khuyến nghị ảnh thay thế trong bản Word khóa luận
 
