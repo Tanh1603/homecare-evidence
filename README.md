@@ -1,13 +1,13 @@
 # HomeCare · Kho minh chứng khóa luận (`homecare-evidence`)
 
-Kho lưu trữ ảnh minh chứng đã chuẩn hóa, khử trùng theo mã băm **SHA-256** (từ **446** ảnh xuống còn **182** ảnh độc bản, cộng **4** ảnh kiểm chứng live mới = **186** ảnh, `0` ảnh lỗi) cho hệ thống HomeCare.
+Kho lưu trữ ảnh minh chứng đã chuẩn hóa, khử trùng theo mã băm **SHA-256** (từ **446** ảnh xuống còn **182** ảnh độc bản, cộng **5** ảnh kiểm chứng live mới = **187** ảnh, `0` ảnh lỗi) cho hệ thống HomeCare.
 
 ## Cấu trúc thư mục
 
 ```text
 homecare-evidence/
 ├── README.md
-├── evidence.csv              # Bảng đối chiếu đầy đủ 186 ảnh (UTF-8, SHA-256, đường dẫn cũ/mới)
+├── evidence.csv              # Bảng đối chiếu đầy đủ 187 ảnh (UTF-8, SHA-256, đường dẫn cũ/mới)
 ├── screenshots/
 │   ├── web-desktop/          # 1440×900 (guest, customer, technician, organization, admin)
 │   ├── web-responsive/       # 390×844 (guest, customer, technician, organization, admin)
