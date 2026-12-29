@@ -43,7 +43,19 @@
 - **AI ảnh riêng tư (P1.2):** Đã kiểm chứng trước đó qua endpoint `GET /api/v1/media/{mediaId}/read-url`: chủ sở hữu `200 OK`, tài khoản khách hàng khác `403 Forbidden`, chưa đăng nhập `401 Unauthorized`.
 - **AI đa ảnh (P1.1):** Đã bổ sung kiểm thử đơn vị trong `homecare-ai-agent#15` (`AI_MAX_IMAGES_PER_TURN=3`, handoff `media_id` qua Redis, `BinaryContent` đa ảnh).
 - **Kubernetes (`k3d-homecare`):** Đang chạy ổn định `10/10` pods Ready (`gateway-service` `2/2`, HPA `cpu: 8%/70%`, `min=2`, `max=3`), hai container `homecare-ai-agent-prod-ai-api-1` và `homecare-ai-agent-prod-ai-worker-1` đều `healthy`.
-- **Load test (k6 / baseline lịch sử 2026-12-21):** Baseline đọc DEV local đã ghi nhận tại `docs/QA/results/load-test-2026-12-21.json` (`10 VUs: 170.42 RPS, p95 121.12ms`, `25 VUs: 201.88 RPS, p95 404.18ms`, `50 VUs: 191.20 RPS, p95 848.54ms`, `0% errors`). Chưa chạy lại đợt benchmark k6 mới trực tiếp trên `k3d-homecare` trong phiên này (ghi nhận **BLOCKED** cho benchmark mới).
+- **Load test live trên `k3d-homecare` (2026-12-29, port-forward `18080`, warm-up `5 VUs × 2s` + 3 bậc × `10s`, kết quả lưu tại `docs/QA/results/load-test-k3d-2026-12-29.json`):**
+  - `10 VUs`: `117 req`, `9.92 RPS`, `p50=481.07 ms`, `p95=2854.74 ms`, `p99=3153.74 ms`, `err=0.0%`
+  - `25 VUs`: `176 req`, `15.67 RPS`, `p50=429.84 ms`, `p95=6180.70 ms`, `p99=7330.79 ms`, `err=21.02%`
+  - `50 VUs`: `1299 req`, `125.96 RPS`, `p50=237.79 ms`, `p95=2185.05 ms`, `p99=2601.74 ms`, `err=84.37%` (do nghẽn port-forward đơn lẻ + giới hạn tốc độ Gateway; cần đối chiếu thêm qua Grafana Cloud / Ingress trực tiếp)
+  - **HPA scale-out thực tế trên `k3d-homecare`:** trước tải `gateway-service` `cpu: 7%/70%` (`2/2` replicas) → cuối tải tăng vọt **`cpu: 101%/70%`** → trong pha cooldown HPA **tự động mở rộng từ `2` lên `3` pod Ready** (`gateway-service-678b694b45-pkqwb`, `cpu: 10%/70%`).
+- **Xác minh live qua `ngrok` (`quantal-namely-lulu.ngrok-free.dev -> 18080`):**
+  - `GET /api/v1/payments/vnpay/ipn` (hash giả): trả **`200 {"RspCode":"97","Message":"Invalid Checksum"}`** — xác nhận tunnel thông tuyến tới `commerce-service` và từ chối chữ ký sai đúng chuẩn.
+- **Xác minh live `J11` P0.2 (danh sách merchant có sản phẩm AC lắp đặt):**
+  - `d7dfe91d-...`: `AC_REPAIR_INSTALL=2`, `WATER_PURIFIER_SERVICE=0`
+  - `957d5ea6-...`: `AC_REPAIR_INSTALL=2`, `WATER_PURIFIER_SERVICE=0`
+  - `74dd6bdc-...`: `AC_REPAIR_INSTALL=0`, `WATER_PURIFIER_SERVICE=3`
+- **Xác minh live `J20` optimistic lock:** `PATCH /api/v1/cart/items/{id}` với `expectedVersion=999999` (current=`21`) trả **`409 CART_VERSION_CONFLICT`**.
+- **Baseline lịch sử (2026-12-21, DEV local `8080`):** `docs/QA/results/load-test-2026-12-21.json` (`10 VUs: 170.42 RPS, p95 121.12ms`, `25 VUs: 201.88 RPS, p95 404.18ms`, `50 VUs: 191.20 RPS, p95 848.54ms`, `0% errors`).
 - **QA56:** Không chạy lại toàn bộ 56 ca E2E live trong phiên này; tách bạch hoàn toàn với số ca J01–J20 và unit test.
 
 ## 4. Lỗi / việc cần xử lý theo repo
