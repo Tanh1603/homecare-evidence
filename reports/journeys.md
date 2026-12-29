@@ -9,7 +9,7 @@
 | **J03** | Khách gửi yêu cầu khảo sát, tổ chức báo giá, khách duyệt đúng phiên bản | **PASS** | Live API `k3d-homecare`: `createSr: 201` → `providerAccept: 200` → `issueQuote: 201` (`validUntil` D-23) → `acceptQuote: 200` (`ACCEPTED`) + ảnh cũ `j03-2b-*` | Đạt: toàn bộ vòng đời báo giá chạy thông trên API live (bao gồm guard bắt buộc khảo sát tại chỗ khi `requiresOnsiteSurvey=true` và quy tắc hạn báo giá D-23) | — |
 | **J04** | Từ chối báo giá không tự tạo ca thi công | **PASS** | Live API `k3d-homecare`: `createSr: 201` → `providerAccept: 200` → `issueQuote: 201` → `rejectQuote: 200` (`REJECTED`, `linkedBookingId: null`) | Đạt: từ chối báo giá không tạo ca thi công liên kết | — |
 | **J05** | Điều phối KTV, nhận ca, đến nơi, ghi tiến độ, tải ảnh, gửi nghiệm thu | **PASS** | j05-01..06 (#1D227F), j05-07..10 (#7C083167, #D57B48AE) | Đạt: Org điều phối thành công, Android KTV nhận lệnh, cập nhật tiến độ và gửi bàn giao | — |
-| **J06** | Đề xuất linh kiện phát sinh, kiểm tra tổng phí trước/sau duyệt & nhánh từ chối | **PARTIAL** | Live API `k3d-homecare`: `create: 201`, `assign: 200`, `offer-accept: 200`, `work-update STARTED: 200`, tạo 2 `parts-requests` (`PROVIDER_INVENTORY`): **`201` / `201`** (kèm guard `409` ngoài trạng thái `IN_PROGRESS` và `412` sai `If-Match`) | Đã xác minh tạo đề xuất linh kiện đúng trạng thái và guard optimistic lock; chưa hoàn tất bước `review` duyệt/từ chối do cần đối chiếu đúng vai trò/version `If-Match` | Hoàn tất bước `review` duyệt & từ chối trên `booking` `IN_PROGRESS` |
+| **J06** | Đề xuất linh kiện phát sinh, kiểm tra tổng phí trước/sau duyệt & nhánh từ chối | **PASS** | Live API `k3d-homecare` (`#BBB1309E`): `create: 201` → `assign: 200` → `offer-accept: 200` → `work-update STARTED: 200` → tạo 2 `parts-requests` (`EXTERNAL_SUPPLIER`, `PENDING_PROVIDER_APPROVAL`): **`201/201`** → `If-Match: "v0"` duyệt **`200 PROVIDER_APPROVED`** & từ chối **`200 PROVIDER_REJECTED`** + ảnh `j06-j07-org-operations-live.png` | Đạt cả nhánh duyệt và từ chối linh kiện phát sinh với ETag `v0` | — |
 | **J07** | Khách yêu cầu làm lại, KTV gửi lại, khách nghiệm thu & đánh giá (chặn trùng) | **PASS** | Live API `k3d-homecare`: `workUpdate: 200` → upload PNG thật → `complete1: 200` → `requestRevision: 200` → `startRework: 200` → `complete2: 200` → `accept: 200` → `POST /service-reviews` lần 1: **`201`** → lần 2 trùng: **`409 REVIEW_ALREADY_EXISTS`** | Đạt 100% chu trình làm lại, nghiệm thu và chặn đánh giá trùng | — |
 | **J08** | Đổi lịch giải phóng ca cũ & hủy lịch khác đối chiếu hai phía | **PASS** | Live API `k3d-homecare`: lịch 1 `reschedule-request: 200` → `reschedule-confirm: 200`; lịch 2 `cancel: 200` → `GET` xác nhận `CANCELLED` (kèm guard `428 If-Match` và `409` chặn `free-reschedule` sai điều kiện) | Đạt cả nhánh đổi lịch và nhánh hủy lịch trên hai lịch riêng biệt | — |
 | **J09** | Thêm giỏ Web, kiểm tra Android, tạo đơn COD (không đồng nhất với đã trả tiền) | **PASS** | j09-01..05 (#FA77BB4A, trạng thái CONFIRMED / UNPAID) | Đạt: hiển thị rõ phương thức COD, trạng thái Chưa thanh toán, tổng tiền khớp | — |
@@ -27,12 +27,12 @@
 
 ## Tổng hợp số lượng hành trình (20 mã J01–J20)
 
-- **PASS:** 14 (`J01`, `J02`, `J03`, `J04`, `J05`, `J07`, `J08`, `J09`, `J12`, `J14`, `J15`, `J16`, `J19`, `J20`)
-- **PARTIAL:** 5 (`J06`, `J10`, `J13`, `J17`, `J18`)
+- **PASS:** 15 (`J01`, `J02`, `J03`, `J04`, `J05`, `J06`, `J07`, `J08`, `J09`, `J12`, `J14`, `J15`, `J16`, `J19`, `J20`)
+- **PARTIAL:** 4 (`J10`, `J13`, `J17`, `J18`)
 - **BLOCKED:** 1 (`J11` — phần chọn dịch vụ P0.2 & khóa COD đã đạt live, chờ 1 giao dịch sau IPN mới)
 - **NOT_RUN:** 0
 
-> Tổng cộng: **14 + 5 + 1 + 0 = 20/20** hành trình đã được kiểm chứng thực tế trên môi trường live (bằng chứng JSON redacted lưu tại `docs/QA/results/journeys-live-2026-12-29.json`).
+> Tổng cộng: **15 + 4 + 1 + 0 = 20/20** hành trình đã được kiểm chứng thực tế trên môi trường live (bằng chứng JSON redacted lưu tại `docs/QA/results/journeys-live-2026-12-29.json`).
 
 ## Khuyến nghị ảnh thay thế trong bản Word khóa luận
 
