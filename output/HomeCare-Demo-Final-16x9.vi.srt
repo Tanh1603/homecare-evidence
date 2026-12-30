@@ -1,0 +1,51 @@
+1
+00:00:00,400 --> 00:00:20,250
+Chào mừng quý thầy cô đến với phần trình diễn hệ sinh thái dịch vụ gia đình HomeCare. Nền tảng kết nối đồng bộ hộ gia đình, đơn vị dịch vụ, kỹ thuật viên, nhà bán hàng và quản trị viên qua sáu nhóm chức năng cốt lõi từ đặt lịch dịch vụ, thương mại điện tử, quản lý thiết bị cho đến trợ lý AI hỗ trợ ra quyết định.
+
+2
+00:00:21,000 --> 00:00:54,250
+Đầu tiên là quy trình tham gia của đơn vị đối tác. Doanh nghiệp đăng ký hồ sơ trực tuyến trên biểu mẫu công khai. Sau khi được quản trị viên phê duyệt, chủ tổ chức thiết lập đầy đủ hồ sơ năng lực, danh mục gói dịch vụ, biểu phí, đội ngũ kỹ thuật viên, chứng chỉ hành nghề và lịch ca trực trên Cổng Đối tác.
+
+3
+00:00:55,000 --> 00:01:42,250
+Tiếp theo là luồng dịch vụ trọn vẹn từ đầu đến cuối. Khách hàng tìm gói vệ sinh máy lạnh, chọn khung giờ phù hợp, mô tả tình trạng thiết bị và xác nhận đặt lịch. Đơn được điều phối tự động cho kỹ thuật viên phù hợp theo chuyên môn và ca trực. Tại hiện trường, kỹ thuật viên tiếp nhận công việc, bắt đầu thi công, tải ảnh minh chứng thực tế và gửi hoàn tất nghiệm thu. Khách hàng kiểm tra hình ảnh bàn giao, bấm nghiệm thu hoàn tất và gửi đánh giá năm sao; ngay sau đó ca làm việc xuất hiện trong lịch sử hoàn thành của kỹ thuật viên.
+
+4
+00:01:43,000 --> 00:02:15,900
+Ở luồng thương mại điện tử, khách hàng chọn vật tư còn tồn kho, thêm vào giỏ hàng và chọn thanh toán trực tuyến qua cổng VNPay. Sau khi nhập thông tin thẻ ngân hàng nội địa và xác thực mã OTP, hệ thống tự động chuyển hướng về trang chi tiết đơn hàng với trạng thái đã xác nhận và đã thanh toán thành công.
+
+5
+00:02:16,650 --> 00:02:37,900
+Với tính năng quản lý thiết bị gia đình và bảo hành, người dùng theo dõi đầy đủ danh sách các thiết bị điện lạnh đã đăng ký, thời hạn bảo hành điện tử, chu kỳ bảo dưỡng định kỳ cùng toàn bộ lịch sử đặt lịch dịch vụ.
+
+6
+00:02:38,650 --> 00:03:02,400
+Chuyển sang Trợ lý AI HomeCare với năm kịch bản nghiệp vụ trọng tâm. Trước hết là so sánh gói dịch vụ dưới 300 nghìn đồng theo giá và đánh giá. Trợ lý tổng hợp các gói phù hợp kèm thẻ gợi ý trực quan; khách hàng bấm Đặt lịch ngay để mở biểu mẫu điền sẵn dịch vụ, xác nhận đặt lịch và kiểm tra ngay đơn mới trong danh sách lịch hẹn.
+
+7
+00:03:03,150 --> 00:03:38,400
+Thứ hai, trợ lý truy vấn trực tiếp danh sách thiết bị và tình trạng bảo hành thực tế của hộ gia đình. Khi người dùng yêu cầu tạo lịch nhắc bảo trì định kỳ sáu tháng cho máy lạnh, trợ lý hiển thị thẻ xác nhận thao tác ngay trong hội thoại; sau khi người dùng bấm xác nhận, lịch bảo dưỡng được lưu ngay vào hồ sơ thiết bị.
+
+8
+00:03:39,150 --> 00:04:16,400
+Thứ ba là khả năng chẩn đoán đa phương thức qua hình ảnh và cảnh báo an toàn. Khi khách hàng gửi ảnh ổ cắm máy lạnh bị cháy sém có mùi khét, trợ lý lập tức nhận diện nguy cơ chập điện, khuyến cáo ngắt cầu dao và tuyệt đối không tự sửa chữa. Khi hỏi nối tiếp trong cùng phiên trò chuyện, trợ lý giữ nguyên ngữ cảnh sự cố và gợi ý đúng gói xử lý khẩn cấp.
+
+9
+00:04:17,150 --> 00:04:40,400
+Thứ tư, khi khách hàng tra cứu mã lỗi kỹ thuật như lỗi U4 trên máy lạnh Daikin, trợ lý tìm kiếm tài liệu kỹ thuật trực tuyến và đính kèm nguồn tham khảo có đường dẫn kiểm chứng. Tiếp đó, người dùng hỏi nhanh tình trạng lịch hẹn và đơn hàng gần nhất rồi bấm mở thẳng trang chi tiết.
+
+10
+00:04:41,150 --> 00:05:05,900
+Thứ năm là kiểm soát an toàn và đồng bộ đa nền tảng. Khi người dùng yêu cầu xem dữ liệu khách hàng khác hoặc ép tự đặt lịch không qua xác nhận, trợ lý từ chối lịch sự và dứt khoát. Trên ứng dụng Android, khách hàng mở mục lịch sử hội thoại, chọn đúng cuộc trò chuyện vừa trao đổi trên Web và bấm trực tiếp thẻ dịch vụ để chuyển sang màn hình đặt lịch điền sẵn thông tin.
+
+11
+00:05:06,650 --> 00:05:21,900
+Tại Cổng Quản trị Nền tảng, quản trị viên giám sát tổng thể hệ thống, xét duyệt hồ sơ tổ chức mới, quản lý danh mục dịch vụ, theo dõi yêu cầu bảo hành, xử lý tranh chấp và kiểm duyệt đánh giá.
+
+12
+00:05:22,650 --> 00:05:40,740
+Cuối cùng là giám sát vận hành và khả năng mở rộng tự động. Toàn bộ các dịch vụ vi mô vận hành ổn định trên cụm điều phối container với cơ chế tự động mở rộng theo tải và đồng bộ chỉ số lưu lượng, độ trễ thời gian thực về bảng điều khiển Grafana.
+
+13
+00:05:41,490 --> 00:05:55,773
+Tổng kết lại, HomeCare đã hoàn thiện một hệ sinh thái dịch vụ gia đình đồng bộ giữa Web và di động, đáp ứng trọn vẹn từ quản lý đối tác, đặt lịch thi công, thương mại điện tử đến trợ lý AI an toàn. Xin chân thành cảm ơn quý thầy cô đã lắng nghe.

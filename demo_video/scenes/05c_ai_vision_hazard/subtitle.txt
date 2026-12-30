@@ -1,0 +1,1 @@
+Thứ ba là khả năng chẩn đoán đa phương thức qua hình ảnh và cảnh báo an toàn. Khi khách hàng gửi ảnh ổ cắm máy lạnh bị cháy sém có mùi khét, trợ lý lập tức nhận diện nguy cơ chập điện, khuyến cáo ngắt cầu dao và tuyệt đối không tự sửa chữa. Khi hỏi nối tiếp trong cùng phiên trò chuyện, trợ lý giữ nguyên ngữ cảnh sự cố và gợi ý đúng gói xử lý khẩn cấp.

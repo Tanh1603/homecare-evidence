@@ -1,0 +1,175 @@
+{
+  "generated_at": "2026-12-30",
+  "language": "vi-VN",
+  "tts_engine": "Gemini 2.5/3.1 Flash Native Neural TTS (Kore)",
+  "web_target": "https://homecare-uit.vercel.app",
+  "backend_target": "https://homecare-api-uit.malaysiawest.cloudapp.azure.com (aks-homecare, malaysiawest)",
+  "llm_model": "gemini-3.5-flash-lite",
+  "vnpay_sandbox_order": {
+    "uuid": "dd94b4db-dbb9-4b86-8217-b02dfb341048",
+    "short_code": "#DD94B4DB",
+    "bank_code": "NCB",
+    "vnp_ResponseCode": "00",
+    "vnp_TransactionNo": "15785818",
+    "status": "CONFIRMED / PAID"
+  },
+  "output_video": "HomeCare-Demo-Full-AZ-TiengViet-16x9.mp4",
+  "subtitle_file": "HomeCare-Demo-Full-AZ-TiengViet-16x9.vi.srt",
+  "total_duration_sec": 440.37,
+  "size_mb": 25.3,
+  "segments": [
+    {
+      "segment": "00_intro",
+      "actor": "Hệ thống",
+      "platform": "Slide Mở đầu",
+      "source_file": "intro_vi.png",
+      "start_sec": 0.0,
+      "end_sec": 20.77,
+      "duration_sec": 20.77
+    },
+    {
+      "segment": "01_onboard",
+      "actor": "Đối tác đăng ký",
+      "platform": "Web (Vercel)",
+      "source_file": "f01_org_onboarding_form.webm",
+      "start_sec": 20.77,
+      "end_sec": 35.48,
+      "duration_sec": 14.71
+    },
+    {
+      "segment": "02_resources",
+      "actor": "Chủ tổ chức",
+      "platform": "Web (Vercel)",
+      "source_file": "f02_org_resources.webm",
+      "start_sec": 35.48,
+      "end_sec": 73.48,
+      "duration_sec": 38.0
+    },
+    {
+      "segment": "03a_cust_web",
+      "actor": "Khách hàng",
+      "platform": "Web (Vercel)",
+      "source_file": "f03_customer_web_booking.webm",
+      "start_sec": 73.48,
+      "end_sec": 109.48,
+      "duration_sec": 36.0
+    },
+    {
+      "segment": "03b_cust_and",
+      "actor": "Khách hàng",
+      "platform": "Android (AKS Malaysia)",
+      "source_file": "f03b_customer_android.mp4",
+      "start_sec": 109.48,
+      "end_sec": 143.79,
+      "duration_sec": 34.31
+    },
+    {
+      "segment": "04_provider",
+      "actor": "Đối tác điều phối",
+      "platform": "Web (Vercel)",
+      "source_file": "f04_provider_dispatch.webm",
+      "start_sec": 143.79,
+      "end_sec": 171.79,
+      "duration_sec": 28.0
+    },
+    {
+      "segment": "05a_tech_exec",
+      "actor": "Kỹ thuật viên",
+      "platform": "Web (Vercel)",
+      "source_file": "f05a_tech_exec_az.webm",
+      "start_sec": 171.79,
+      "end_sec": 190.38,
+      "duration_sec": 18.59
+    },
+    {
+      "segment": "05b_tech_and",
+      "actor": "KTV SG_AC_3",
+      "platform": "HomeCare Pro Android",
+      "source_file": "f05b_technician_android.mp4",
+      "start_sec": 190.38,
+      "end_sec": 210.95,
+      "duration_sec": 20.57
+    },
+    {
+      "segment": "05c_cust_accept",
+      "actor": "Khách hàng",
+      "platform": "Web (Vercel)",
+      "source_file": "f05c_cust_accept_review.webm",
+      "start_sec": 210.95,
+      "end_sec": 226.57,
+      "duration_sec": 15.62
+    },
+    {
+      "segment": "05d_tech_hist",
+      "actor": "Kỹ thuật viên",
+      "platform": "Web (Vercel)",
+      "source_file": "f05d_tech_history_done.webm",
+      "start_sec": 226.57,
+      "end_sec": 235.88,
+      "duration_sec": 9.31
+    },
+    {
+      "segment": "07_commerce",
+      "actor": "Khách hàng (VNPay)",
+      "platform": "Web → VNPay Sandbox → AKS",
+      "source_file": "f07_vnpay_sandbox_az.webm",
+      "start_sec": 235.88,
+      "end_sec": 269.53,
+      "duration_sec": 33.65
+    },
+    {
+      "segment": "06_devices",
+      "actor": "Khách hàng",
+      "platform": "Web (Vercel)",
+      "source_file": "f06_devices_loaded.webm",
+      "start_sec": 269.53,
+      "end_sec": 292.24,
+      "duration_sec": 22.7
+    },
+    {
+      "segment": "08_ai_agent",
+      "actor": "Khách hàng + AI",
+      "platform": "Web → AKS Malaysia (Gemini 3.5)",
+      "source_file": "f08_combined.mp4",
+      "start_sec": 292.24,
+      "end_sec": 349.97,
+      "duration_sec": 57.73
+    },
+    {
+      "segment": "08b_ai_and",
+      "actor": "Khách hàng",
+      "platform": "Android (AKS Malaysia)",
+      "source_file": "f08b_android_ai_sync.mp4",
+      "start_sec": 349.97,
+      "end_sec": 360.91,
+      "duration_sec": 10.94
+    },
+    {
+      "segment": "09_admin",
+      "actor": "Quản trị viên",
+      "platform": "Web (Vercel)",
+      "source_file": "f09_admin_governance.webm",
+      "start_sec": 360.91,
+      "end_sec": 404.91,
+      "duration_sec": 44.0
+    },
+    {
+      "segment": "09b_cloud",
+      "actor": "Hạ tầng Cloud",
+      "platform": "AKS Malaysia + Grafana Cloud",
+      "source_file": "cloud_proof_vi.png",
+      "start_sec": 404.91,
+      "end_sec": 423.95,
+      "duration_sec": 19.04
+    },
+    {
+      "segment": "10_closing",
+      "actor": "Hệ thống",
+      "platform": "Slide Tổng kết",
+      "source_file": "closing_vi.png",
+      "start_sec": 423.95,
+      "end_sec": 440.35,
+      "duration_sec": 16.4
+    }
+  ]
+}

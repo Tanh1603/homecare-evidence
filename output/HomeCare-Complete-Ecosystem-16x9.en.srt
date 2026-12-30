@@ -1,0 +1,52 @@
+1
+00:00:00,350 --> 00:00:16,662
+HomeCare. Complete ecosystem demonstration running live on Vercel, Azure Kubernetes Service, and Android. Follow one newly created booking across Customer, Provider, Technician, Commerce, AI Assistant, and Admin.
+
+2
+00:00:17,362 --> 00:00:31,504
+Flow one. Organization onboarding. Service providers register through the public HomeCare Web portal with business details, legal entity information, and operating address for administrator review.
+
+3
+00:00:32,204 --> 00:01:34,671
+Flow two. Organization resource setup. Approved partners configure profile settings, fixed and survey service packages, technician workforce, credentials, weekly shift calendars, and dispatch rules.
+
+4
+00:01:35,371 --> 00:02:22,037
+Flow three, part A. Customer Web booking. On the live storefront, the homeowner selects air conditioner cleaning priced at 180,000 dong, chooses an available slot, enters symptoms, and creates booking C 0 1 0 6 E B 2.
+
+5
+00:02:22,737 --> 00:02:56,349
+Flow three, part B. Customer Android. Opening the mobile app with the same account synchronizes live bookings, household devices, warranties, and the built-in AI assistant.
+
+6
+00:02:57,049 --> 00:03:31,716
+Flow four. Provider intake and dispatch. In the Organization Portal, booking C 0 1 0 6 E B 2 appears immediately, auto-dispatched to technician K T V S G A C 3 alongside workforce schedules and commerce orders.
+
+7
+00:03:32,416 --> 00:03:52,849
+Flow five, part A. Technician Web Portal. Signing in as the assigned specialist displays booking C 0 1 0 6 E B 2 with full customer instructions, shift calendar, and completed job history.
+
+8
+00:03:53,549 --> 00:04:13,416
+Flow five, part B. HomeCare Pro Technician Android. On mobile, the exact same booking appears under suffix E 6 E 1 3 C with address, four-step execution checklist, and live schedule.
+
+9
+00:04:14,116 --> 00:04:41,056
+Flow six. Customer follow-up and household devices. Returning to Customer Web confirms synchronized booking status and tracks individual appliances, maintenance cycles, and warranties.
+
+10
+00:04:41,756 --> 00:05:20,496
+Flow seven. Commerce and Cash on Delivery. The customer browses live inventory, adds a replacement filter to cart, completes checkout with Cash on Delivery, and tracks newly created order 3 3 1 2 7 7 7 5.
+
+11
+00:05:21,196 --> 00:06:01,936
+Flow eight. HomeCare AI Assistant running live on Azure Kubernetes. The multi-agent system diagnoses air conditioner symptoms, checks household devices, and recommends eligible services under 300,000 dong without ever mutating transactions automatically.
+
+12
+00:06:02,636 --> 00:07:15,416
+Flow nine. Platform administration and governance. Administrators monitor platform health, verify partner organizations, resolve escalated disputes, oversee warranties, and moderate customer reviews.
+
+13
+00:07:16,116 --> 00:07:26,454
+One connected platform across Web, Android, Cloud Kubernetes, and AI. HomeCare. Your Home. Our Care.
+

@@ -1,0 +1,1 @@
+Với tính năng quản lý thiết bị gia đình và bảo hành, người dùng theo dõi đầy đủ danh sách các thiết bị điện lạnh đã đăng ký, thời hạn bảo hành điện tử, chu kỳ bảo dưỡng định kỳ cùng toàn bộ lịch sử đặt lịch dịch vụ.

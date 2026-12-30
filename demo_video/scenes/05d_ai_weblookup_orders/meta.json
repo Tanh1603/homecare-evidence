@@ -1,0 +1,15 @@
+{
+  "r1": {
+    "ok": true,
+    "hasErr": false,
+    "len": 2955
+  },
+  "r2": {
+    "ok": true,
+    "hasErr": false,
+    "len": 6920
+  },
+  "openedDetail": false,
+  "finalUrl": "https://homecare-uit.vercel.app/ai",
+  "videoMb": 9.17
+}

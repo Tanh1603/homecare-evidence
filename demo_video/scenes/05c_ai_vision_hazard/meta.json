@@ -1,0 +1,13 @@
+{
+  "r1": {
+    "ok": true,
+    "hasErr": false,
+    "len": 1944
+  },
+  "r2": {
+    "ok": true,
+    "hasErr": false,
+    "len": 3415
+  },
+  "videoMb": 8.77
+}

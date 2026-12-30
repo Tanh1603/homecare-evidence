@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "language": "vi-VN",
+  "output_video": "../output/HomeCare-Demo-Final-16x9.mp4",
+  "output_srt": "../output/HomeCare-Demo-Final-16x9.vi.srt",
+  "scenes": [
+    "00_intro",
+    "01_partner_setup",
+    "02_service_az",
+    "03_commerce_vnpay",
+    "04_devices_warranty",
+    "05a_ai_compare_book",
+    "05b_ai_device_maint",
+    "05c_ai_vision_hazard",
+    "05d_ai_weblookup_orders",
+    "05e_ai_safety_android",
+    "06_admin",
+    "06b_ops_monitoring",
+    "07_outro"
+  ]
+}

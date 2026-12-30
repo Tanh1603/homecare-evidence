@@ -1,0 +1,1 @@
+Thứ năm là kiểm soát an toàn và đồng bộ đa nền tảng. Khi người dùng yêu cầu xem dữ liệu khách hàng khác hoặc ép tự đặt lịch không qua xác nhận, trợ lý từ chối lịch sự và dứt khoát. Trên ứng dụng Android, khách hàng mở mục lịch sử hội thoại, chọn đúng cuộc trò chuyện vừa trao đổi trên Web và bấm trực tiếp thẻ dịch vụ để chuyển sang màn hình đặt lịch điền sẵn thông tin.

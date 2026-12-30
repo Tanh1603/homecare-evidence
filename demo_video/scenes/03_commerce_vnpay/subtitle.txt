@@ -1,0 +1,1 @@
+Ở luồng thương mại điện tử, khách hàng chọn vật tư còn tồn kho, thêm vào giỏ hàng và chọn thanh toán trực tuyến qua cổng VNPay. Sau khi nhập thông tin thẻ ngân hàng nội địa và xác thực mã OTP, hệ thống tự động chuyển hướng về trang chi tiết đơn hàng với trạng thái đã xác nhận và đã thanh toán thành công.

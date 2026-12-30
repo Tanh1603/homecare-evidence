@@ -1,0 +1,1 @@
+Cuối cùng là giám sát vận hành và khả năng mở rộng tự động. Toàn bộ các dịch vụ vi mô vận hành ổn định trên cụm điều phối container với cơ chế tự động mở rộng theo tải và đồng bộ chỉ số lưu lượng, độ trễ thời gian thực về bảng điều khiển Grafana.

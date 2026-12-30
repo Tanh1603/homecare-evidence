@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-30",
+  "web_target": "https://homecare-uit.vercel.app",
+  "backend_target": "https://homecare-api-uit.eastasia.cloudapp.azure.com (aks-homecare)",
+  "e2e_booking": {
+    "uuid": "c0106eb2-0c12-4c87-b53d-bbbb02e6e13c",
+    "web_code": "#C0106EB2",
+    "android_tech_code": "#E6E13C",
+    "customer_account": "demo-customer-04@homecare.test",
+    "provider_account": "demo-owner-orgsgac@homecare.test",
+    "assigned_technician_account": "tech_sg_ac_3@homecare.test",
+    "service_id": "2259058b-11fe-42fa-b35b-431bcf630985",
+    "quoted_price_vnd": 180000,
+    "status_verified": "ASSIGNED (AI_DISPATCHER -> KTV SG_AC_3)"
+  },
+  "commerce_cod_order": {
+    "uuid": "33127775-5492-4f76-b4a3-abdc01a4dfc1",
+    "short_code": "#33127775",
+    "payment_method": "COD",
+    "http_status": 201
+  },
+  "ai_agent_live": {
+    "turn1_completed": true,
+    "turn2_completed": true,
+    "aks_service": "ai-api:8000 + ai-worker (sha-b17a00544ffc)"
+  },
+  "output_video": "HomeCare-Complete-Ecosystem-16x9.mp4",
+  "total_duration_sec": 446.83,
+  "size_mb": 22.63,
+  "segments": [
+    {
+      "segment": "00_intro",
+      "actor": "System",
+      "platform": "Title",
+      "source_file": "intro.png",
+      "start_sec": 0.0,
+      "end_sec": 17.01,
+      "duration_sec": 17.01
+    },
+    {
+      "segment": "01_onboard",
+      "actor": "Org Applicant",
+      "platform": "Web (Vercel)",
+      "source_file": "f01_org_onboarding_form.webm",
+      "start_sec": 17.01,
+      "end_sec": 31.85,
+      "duration_sec": 14.84
+    },
+    {
+      "segment": "02_resources",
+      "actor": "Org Owner (orgSgAc)",
+      "platform": "Web (Vercel)",
+      "source_file": "f02_org_resources.webm",
+      "start_sec": 31.85,
+      "end_sec": 95.02,
+      "duration_sec": 63.17
+    },
+    {
+      "segment": "03a_cust_web",
+      "actor": "Customer (demo-customer-04)",
+      "platform": "Web (Vercel)",
+      "source_file": "f03_customer_web_booking.webm",
+      "start_sec": 95.02,
+      "end_sec": 142.39,
+      "duration_sec": 47.37
+    },
+    {
+      "segment": "03b_cust_and",
+      "actor": "Customer (demo-customer-04)",
+      "platform": "Android (AKS)",
+      "source_file": "f03b_customer_android.mp4",
+      "start_sec": 142.39,
+      "end_sec": 176.7,
+      "duration_sec": 34.31
+    },
+    {
+      "segment": "04_provider",
+      "actor": "Org Owner (orgSgAc)",
+      "platform": "Web (Vercel)",
+      "source_file": "f04_provider_dispatch.webm",
+      "start_sec": 176.7,
+      "end_sec": 212.07,
+      "duration_sec": 35.37
+    },
+    {
+      "segment": "05a_tech_web",
+      "actor": "Technician (tech_sg_ac_3)",
+      "platform": "Web (Vercel)",
+      "source_file": "f05a_technician_web.webm",
+      "start_sec": 212.07,
+      "end_sec": 233.2,
+      "duration_sec": 21.13
+    },
+    {
+      "segment": "05b_tech_and",
+      "actor": "Technician (tech_sg_ac_3)",
+      "platform": "Android (AKS)",
+      "source_file": "f05b_technician_android.mp4",
+      "start_sec": 233.2,
+      "end_sec": 253.77,
+      "duration_sec": 20.57
+    },
+    {
+      "segment": "06_followup",
+      "actor": "Customer (demo-customer-04)",
+      "platform": "Web (Vercel)",
+      "source_file": "f06_customer_followup_devices.webm",
+      "start_sec": 253.77,
+      "end_sec": 281.41,
+      "duration_sec": 27.64
+    },
+    {
+      "segment": "07_commerce",
+      "actor": "Customer (demo-customer-04)",
+      "platform": "Web (Vercel)",
+      "source_file": "f07_commerce_cod.webm",
+      "start_sec": 281.41,
+      "end_sec": 320.85,
+      "duration_sec": 39.44
+    },
+    {
+      "segment": "08_ai_agent",
+      "actor": "Customer + AI Agent",
+      "platform": "Web (Vercel -> AKS)",
+      "source_file": "f08_ai_agent_live.webm",
+      "start_sec": 320.85,
+      "end_sec": 362.29,
+      "duration_sec": 41.44
+    },
+    {
+      "segment": "09_admin",
+      "actor": "Admin (demo-admin)",
+      "platform": "Web (Vercel)",
+      "source_file": "f09_admin_governance.webm",
+      "start_sec": 362.29,
+      "end_sec": 435.77,
+      "duration_sec": 73.48
+    },
+    {
+      "segment": "10_closing",
+      "actor": "System",
+      "platform": "Closing",
+      "source_file": "closing.png",
+      "start_sec": 435.77,
+      "end_sec": 446.8,
+      "duration_sec": 11.04
+    }
+  ]
+}

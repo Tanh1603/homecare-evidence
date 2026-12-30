@@ -1,0 +1,1 @@
+Thứ hai, trợ lý truy vấn trực tiếp danh sách thiết bị và tình trạng bảo hành thực tế của hộ gia đình. Khi người dùng yêu cầu tạo lịch nhắc bảo trì định kỳ sáu tháng cho máy lạnh, trợ lý hiển thị thẻ xác nhận thao tác ngay trong hội thoại; sau khi người dùng bấm xác nhận, lịch bảo dưỡng được lưu ngay vào hồ sơ thiết bị.
