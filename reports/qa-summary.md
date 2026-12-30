@@ -60,7 +60,8 @@
   - Customer (`7/7 PASS`): `ai-assistant.yaml` (đã sửa placeholder thành `"Mô tả thiết bị, mã lỗi hoặc đính kèm ảnh..."`), `booking-without-device.yaml`, `booking-service.yaml`, `checkout-product.yaml`, `checkout-installation.yaml`, `accept-booking.yaml`, `review-service.yaml`.
   - Technician (`3/3 PASS`): `accept-job.yaml`, `start-job.yaml`, `complete-job.yaml`.
   - Lưu ý Windows: truyền `-e EVIDENCE_DIR=build/maestro-ev` (đường dẫn tương đối dấu `/`) để `takeScreenshot` hoạt động ổn định.
-- **QA56:** Bộ Maestro Android `10/10 PASS` (tách biệt với số ca `J01–J20` và unit test; chưa chạy lại script orchestrator QA56 đầy đủ 56 ca).
+- **Seed chuẩn hóa `2.3.0` (`homecare-api#64` hợp nhất vào `#65`, chạy non-destructive ngày 30/12/2026):** `16` danh mục, `6` tổ chức, `12` KTV, **`80` gói dịch vụ công khai**, **`197` sản phẩm** (`37` tạo mới, **`imageCoveragePct=100.0%`**), `18` hộ gia đình, `68` thiết bị (`496` HTTP requests, `386.9s`, exit `0`; `validate_catalog.py` PASS, `45/45` `seed/tests` PASS).
+- **QA56 Orchestrator đầy đủ (`docs/QA/results/2026-12-30_qa56/`, `663.81s`, `126` file minh chứng):** **`50/56 PASS` (`89.3%` tổng thể, `100%` trên 50 ca đạt/không đạt), `0 FAIL`, `2 BLOCKED` (`QA23`, `QA24`), `4 NEEDS_REVIEW` (`QA34`, `QA42`, `QA43` TalkBack, `QA44` FCM push nền), `0 NOT_RUN`**. (Tách biệt hoàn toàn với `J01–J20` và unit test.)
 
 ## 4. Lỗi / việc cần xử lý theo repo
 
