@@ -1,0 +1,1 @@
+Luồng sáu: chuyển đổi ngữ cảnh giữa chừng và xử lý không có lịch trống. Ngay trong hội thoại đang tra cứu đơn hàng, người dùng đổi ý hỏi lịch bảo dưỡng máy lọc nước lúc hai giờ sáng mai. Trợ lý chuyển mạch dứt khoát không bị lẫn thông tin đơn cũ, kiểm tra lịch làm việc thực tế và thông báo rõ không có khung giờ trống thay vì tự bịa lịch hẹn.

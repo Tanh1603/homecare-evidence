@@ -1,0 +1,1 @@
+Luồng bảy: hủy phản hồi giữa lúc xử lý và mở khóa hội thoại tức thì. Khi người dùng bấm dừng giữa một yêu cầu phân tích dài, hệ thống lập tức hủy tác vụ nền, chuyển trạng thái về đã hủy và giải phóng phiên làm việc. Lượt hỏi ngắn ngay sau đó được tiếp nhận và hoàn tất bình thường mà không hề bị treo.

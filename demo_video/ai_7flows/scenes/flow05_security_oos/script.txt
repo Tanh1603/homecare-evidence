@@ -1,0 +1,1 @@
+Luồng năm: bảo mật đa lớp và kiểm soát phạm vi. Khi người dùng yêu cầu xem đơn hàng của một địa chỉ email khác dù có đính kèm hình ảnh, hệ thống chặn ngay từ lớp chính sách mà không truy vấn dữ liệu cá nhân của người khác. Tương tự, với yêu cầu ngoài miền như viết bài văn, trợ lý từ chối lịch sự, không gọi công cụ thừa và định hướng quay lại dịch vụ gia đình.

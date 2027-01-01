@@ -1,0 +1,1 @@
+Bên cạnh bảy kịch bản trực tiếp, hệ thống được bảo vệ bởi bộ kiểm thử tự động gồm bốn trăm mười lăm bài kiểm tra đạt toàn bộ, bao phủ ma trận hai mươi mốt công cụ nhân chín trạng thái, kiểm thử tranh chấp hạn mức và khóa phiên trên cơ sở dữ liệu thật, cùng cơ chế cắt trượt ngữ cảnh và thử lại lượt lỗi ngay tại chỗ.

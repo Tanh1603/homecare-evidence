@@ -1,0 +1,1 @@
+Luồng ba: tra cứu nghiệp vụ cá nhân đầu cuối. Trợ lý truy xuất chính xác danh sách lịch đặt dịch vụ, báo giá mới nhất, cũng như trạng thái đơn hàng linh kiện và yêu cầu đổi trả của đúng tài khoản đang đăng nhập, hiển thị nhãn trạng thái tiếng Việt nhất quán và phân biệt rõ trường hợp chưa có yêu cầu đổi trả với lỗi hệ thống.

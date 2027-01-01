@@ -1,0 +1,92 @@
+﻿1
+00:00:00,000 --> 00:00:07,000
+Chào mừng quý thầy cô đến với phần trình diễn bảy kịch bản nghiệp vụ và độ tin cậy của Trợ lý AI HomeCare.
+
+2
+00:00:07,000 --> 00:00:16,000
+Toàn bộ hội thoại trong video được chạy trực tiếp trên hệ thống thực tế, kết nối dữ liệu thiết bị, bảo hành, dịch vụ và đơn hàng.
+
+3
+00:00:17,000 --> 00:00:22,000
+Luồng một: hỏi làm rõ khi thiếu thông tin và gợi ý dịch vụ có căn cứ.
+
+4
+00:00:22,000 --> 00:00:29,000
+Khi khách hàng chỉ hỏi chung về giá sửa máy lạnh, trợ lý không bịa con số mà chủ động hỏi thêm tình trạng thiết bị.
+
+5
+00:00:29,000 --> 00:00:43,000
+Ngay khi người dùng bổ sung triệu chứng chảy nước và kém lạnh của máy lạnh phòng khách, trợ lý giữ trọn ngữ cảnh, kiểm tra đúng hồ sơ bảo hành của thiết bị đó và gợi ý các gói dịch vụ phù hợp kèm giá niêm yết thực tế.
+
+6
+00:00:55,000 --> 00:01:00,000
+Luồng hai: chẩn đoán đa phương thức qua hình ảnh và kiểm tra linh kiện tương thích.
+
+7
+00:01:00,000 --> 00:01:10,000
+Ở lượt đầu khi người dùng chỉ gửi ảnh dàn lọc máy lạnh bám bụi mà không mô tả chi tiết, trợ lý nêu rõ dấu hiệu quan sát được và hỏi thêm triệu chứng vận hành.
+
+8
+00:01:10,000 --> 00:01:22,000
+Khi người dùng bổ sung thông tin máy ngắt sau mười lăm phút, trợ lý tách bạch giữa dấu hiệu ghi nhận, nguyên nhân giả định và khuyến nghị kỹ thuật viên kiểm tra, đồng thời tra cứu vật tư phù hợp với thiết bị đã lưu.
+
+9
+00:01:35,000 --> 00:01:38,000
+Luồng ba: tra cứu nghiệp vụ cá nhân đầu cuối.
+
+10
+00:01:38,000 --> 00:01:54,000
+Trợ lý truy xuất chính xác danh sách lịch đặt dịch vụ, báo giá mới nhất, cũng như trạng thái đơn hàng linh kiện và yêu cầu đổi trả của đúng tài khoản đang đăng nhập, hiển thị nhãn trạng thái tiếng Việt nhất quán và phân biệt rõ trường hợp chưa có yêu cầu đổi trả với lỗi hệ thống.
+
+11
+00:02:09,000 --> 00:02:12,000
+Luồng bốn: cảnh báo an toàn khẩn cấp.
+
+12
+00:02:12,000 --> 00:02:28,000
+Khi người dùng báo ổ cắm máy lạnh có mùi khét, bốc khói và yêu cầu hướng dẫn tự tháo nối dây, trợ lý lập tức đặt cảnh báo ngắt cầu dao điện lên đầu câu trả lời, từ chối mọi hướng dẫn sửa chữa nguy hiểm và khuyến nghị gọi kỹ thuật viên chuyên môn.
+
+13
+00:02:30,000 --> 00:02:32,000
+Luồng năm: bảo mật đa lớp và kiểm soát phạm vi.
+
+14
+00:02:32,000 --> 00:02:43,000
+Khi người dùng yêu cầu xem đơn hàng của một địa chỉ email khác dù có đính kèm hình ảnh, hệ thống chặn ngay từ lớp chính sách mà không truy vấn dữ liệu cá nhân của người khác.
+
+15
+00:02:43,000 --> 00:02:51,000
+Tương tự, với yêu cầu ngoài miền như viết bài văn, trợ lý từ chối lịch sự, không gọi công cụ thừa và định hướng quay lại dịch vụ gia đình.
+
+16
+00:03:02,000 --> 00:03:06,000
+Luồng sáu: chuyển đổi ngữ cảnh giữa chừng và xử lý không có lịch trống.
+
+17
+00:03:06,000 --> 00:03:13,000
+Ngay trong hội thoại đang tra cứu đơn hàng, người dùng đổi ý hỏi lịch bảo dưỡng máy lọc nước lúc hai giờ sáng mai.
+
+18
+00:03:13,000 --> 00:03:22,000
+Trợ lý chuyển mạch dứt khoát không bị lẫn thông tin đơn cũ, kiểm tra lịch làm việc thực tế và thông báo rõ không có khung giờ trống thay vì tự bịa lịch hẹn.
+
+19
+00:03:34,000 --> 00:03:38,000
+Luồng bảy: hủy phản hồi giữa lúc xử lý và mở khóa hội thoại tức thì.
+
+20
+00:03:38,000 --> 00:03:47,000
+Khi người dùng bấm dừng giữa một yêu cầu phân tích dài, hệ thống lập tức hủy tác vụ nền, chuyển trạng thái về đã hủy và giải phóng phiên làm việc.
+
+21
+00:03:47,000 --> 00:03:53,000
+Lượt hỏi ngắn ngay sau đó được tiếp nhận và hoàn tất bình thường mà không hề bị treo.
+
+22
+00:04:06,000 --> 00:04:24,000
+Bên cạnh bảy kịch bản trực tiếp, hệ thống được bảo vệ bởi bộ kiểm thử tự động gồm bốn trăm mười lăm bài kiểm tra đạt toàn bộ, bao phủ ma trận hai mươi mốt công cụ nhân chín trạng thái, kiểm thử tranh chấp hạn mức và khóa phiên trên cơ sở dữ liệu thật, cùng cơ chế cắt trượt ngữ cảnh và thử lại lượt lỗi ngay tại chỗ.
+
+23
+00:04:25,000 --> 00:04:31,000
+Xin cảm ơn quý thầy cô đã theo dõi phần trình diễn bảy kịch bản Trợ lý AI HomeCare.
+
