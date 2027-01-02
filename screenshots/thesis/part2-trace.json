@@ -1,0 +1,23 @@
+{
+  "part": "part2_commerce_j11_vnpay_409",
+  "timestamp": "2027-01-02T11:24:51.789Z",
+  "ids": {
+    "installableProductId": "8b6c22f2-fdf0-4a73-944c-31cc3de0feb7",
+    "installableSku": "DEMO-APP-077"
+  },
+  "checks": [
+    {
+      "flow": "Flow 5",
+      "name": "UI handles HTTP 409 CART_VERSION_CONFLICT",
+      "pass": false,
+      "detail": "status=undefined"
+    }
+  ],
+  "snapshots": [
+    {
+      "filename": "H4-05_cart_version_conflict_ui.png",
+      "sizeKb": 81,
+      "note": "Flow 5: Live HTTP 409 CART_VERSION_CONFLICT toast & auto-refresh UI"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "generatedAt": "2027-01-02T10:55:51.852Z",
+  "baseUrl": "http://localhost:3000",
+  "ngrokUrl": "https://quantal-namely-lulu.ngrok-free.dev",
+  "checks": [
+    {
+      "flow": "Flow 1",
+      "name": "Customer login",
+      "pass": true,
+      "detail": "http://localhost:3000/"
+    },
+    {
+      "flow": "Flow 1",
+      "name": "UI cleanliness (Customer /services)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 1",
+      "name": "UI cleanliness (Customer Booking Form + Live Availability)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 1/4",
+      "name": "UI cleanliness (Customer /bookings list)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 4",
+      "name": "UI cleanliness (Customer Booking Detail)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "Locate installable product (DEMO-APP-001)",
+      "pass": true,
+      "detail": "DEMO-PRT-089 (Màng lọc HEPA Philips NanoProtect FY0194/30 cho AC0820/10)"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "Add installable product qty=1 to cart",
+      "pass": true,
+      "detail": "HTTP 200"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "UI cleanliness (Customer /cart (qty=1))",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "Optimistic lock HTTP 409 CART_VERSION_CONFLICT",
+      "pass": true,
+      "detail": "HTTP 409"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "UI cleanliness (Customer /checkout)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "UI cleanliness (Customer /orders/[id])",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Device Lifecycle",
+      "name": "UI cleanliness (Customer /appliances)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Device Lifecycle",
+      "name": "Customer Warranty Claim dialog opens",
+      "pass": true,
+      "detail": "dialogVisible=true"
+    },
+    {
+      "flow": "AI Agent",
+      "name": "Live Web AI grounded service cards",
+      "pass": true,
+      "detail": "serviceCards=6"
+    },
+    {
+      "flow": "Governance",
+      "name": "RBAC: Customer blocked from /admin",
+      "pass": true,
+      "detail": "Redirected to http://localhost:3000/unauthorized"
+    },
+    {
+      "flow": "Flow 3",
+      "name": "Org Owner login",
+      "pass": true,
+      "detail": "http://localhost:3000/org"
+    },
+    {
+      "flow": "Flow 3",
+      "name": "UI cleanliness (Org /org/operations)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 3",
+      "name": "UI cleanliness (Org /org/dispatch)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Flow 4",
+      "name": "Technician login",
+      "pass": true,
+      "detail": "http://localhost:3000/technician"
+    },
+    {
+      "flow": "Flow 4",
+      "name": "UI cleanliness (Technician job detail)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    },
+    {
+      "flow": "Governance",
+      "name": "Admin login",
+      "pass": true,
+      "detail": "http://localhost:3000/admin"
+    },
+    {
+      "flow": "Governance",
+      "name": "UI cleanliness (Admin /admin/disputes)",
+      "pass": true,
+      "detail": "0 raw enums, 0 ISO timestamps"
+    }
+  ],
+  "snapshots": [
+    {
+      "filename": "H4-01_service_booking_desktop.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-01_service_booking_desktop.png",
+      "sizeKb": 129,
+      "note": "Flow 1: Customer Booking form with live 30-min availability slots"
+    },
+    {
+      "filename": "H4-03b_customer_booking_acceptance_review.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-03b_customer_booking_acceptance_review.png",
+      "sizeKb": 93,
+      "note": "Flow 4: Customer booking detail, acceptance & review"
+    },
+    {
+      "filename": "H4-04a_cart_installation_qty1.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-04a_cart_installation_qty1.png",
+      "sizeKb": 69,
+      "note": "Flow 5: Cart qty=1 showing installation offering selector"
+    },
+    {
+      "filename": "H4-04b_cart_installation_qty2.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-04b_cart_installation_qty2.png",
+      "sizeKb": 69,
+      "note": "Flow 5: Cart qty=2 enforcing 1-1-1-1 installation limit"
+    },
+    {
+      "filename": "H4-04c_checkout_cod_vnpay.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-04c_checkout_cod_vnpay.png",
+      "sizeKb": 69,
+      "note": "Flow 5: Checkout COD/VNPAY & address/order summary"
+    },
+    {
+      "filename": "H4-04d_order_detail_review_return.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-04d_order_detail_review_return.png",
+      "sizeKb": 72,
+      "note": "Flow 5: Order detail with review, return & install link"
+    },
+    {
+      "filename": "H4-06_device_lifecycle_appliances.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-06_device_lifecycle_appliances.png",
+      "sizeKb": 124,
+      "note": "Device Lifecycle: Registered devices & household profile"
+    },
+    {
+      "filename": "H4-06b_device_warranty_claim_dialog.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-06b_device_warranty_claim_dialog.png",
+      "sizeKb": 187,
+      "note": "Device Lifecycle: Customer Warranty Claim submission dialog"
+    },
+    {
+      "filename": "H4-07_ai_assisted_interaction_web.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-07_ai_assisted_interaction_web.png",
+      "sizeKb": 120,
+      "note": "AI Agent: 3-tier grounded response + live availability service cards on Web"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_services.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\AppendixC_responsive_390x844_services.png",
+      "sizeKb": 212,
+      "note": "Appendix C: Responsive 390x844 Services catalog"
+    },
+    {
+      "filename": "H4-02a_org_operations_queue.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-02a_org_operations_queue.png",
+      "sizeKb": 236,
+      "note": "Flow 3: Organization operations queue (localized Vietnamese)"
+    },
+    {
+      "filename": "H4-02b_org_dispatch_board.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-02b_org_dispatch_board.png",
+      "sizeKb": 106,
+      "note": "Flow 3: Organization dispatch board & technician schedule"
+    },
+    {
+      "filename": "H4-03a_technician_job_execution.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-03a_technician_job_execution.png",
+      "sizeKb": 92,
+      "note": "Flow 4: Technician Web job detail & localized work log"
+    },
+    {
+      "filename": "H4-09_admin_disputes_48h.png",
+      "path": "c:\\Projects\\homecare\\docs\\QA\\thesis-figures\\screenshots\\thesis\\H4-09_admin_disputes_48h.png",
+      "sizeKb": 86,
+      "note": "Governance: Admin disputes 48h SLA management"
+    }
+  ],
+  "pageErrors": []
+}
