@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2027-01-02T15:13:26.543Z",
+  "baseUrl": "http://localhost:3000",
+  "viewportDesktop": "1440x900",
+  "viewportResponsive": "390x844",
+  "entities": {
+    "j11OrderId": "ee59b25e-2b5d-4e3b-8573-f6812ebc2b20",
+    "j11InstallBookingId": "2c19417b-7803-474e-8eed-2a694374df51",
+    "j11VnpayTxnNo": "VNP15786987",
+    "j11AmountVnd": 9240000,
+    "quotationDrawerServiceRequestId": "c4e3305c-3d25-461a-bfc9-28afacb2103a",
+    "approvedQuoteBookingId": "c4b56ed5-ac18-4b05-8ea1-4f336aeb807d"
+  },
+  "screenshots": [
+    {
+      "label": "Danh mục dịch vụ khách hàng",
+      "file": "screenshots/desktop/H4-01a_customer_services.png",
+      "bytes": 682796,
+      "url": "http://localhost:3000/services",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Chi tiết lịch hẹn vừa tạo (REQUESTED)",
+      "file": "screenshots/desktop/H4-01c_booking_created_requested.png",
+      "bytes": 79912,
+      "url": "http://localhost:3000/bookings/c4b56ed5-ac18-4b05-8ea1-4f336aeb807d",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Đơn VNPAY J11 đã giao và liên kết lịch lắp đặt",
+      "file": "screenshots/desktop/H4-04e_j11_vnpay_linked_booking.png",
+      "bytes": 81975,
+      "url": "http://localhost:3000/orders/ee59b25e-2b5d-4e3b-8573-f6812ebc2b20",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Giỏ hàng sản phẩm lắp đặt (SL=1)",
+      "file": "screenshots/desktop/H4-04a_cart_installation_qty1.png",
+      "bytes": 50639,
+      "url": "http://localhost:3000/cart",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Thanh toán COD/VNPAY kèm tùy chọn lắp đặt",
+      "file": "screenshots/desktop/H4-04c_checkout_cod_vnpay.png",
+      "bytes": 39166,
+      "url": "http://localhost:3000/checkout",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Giỏ hàng khi tăng SL=2 (khóa chọn lắp đặt)",
+      "file": "screenshots/desktop/H4-04b_cart_installation_qty2.png",
+      "bytes": 50639,
+      "url": "http://localhost:3000/cart",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Quản lý thiết bị & bảo hành điện tử",
+      "file": "screenshots/desktop/H4-06a_customer_appliances.png",
+      "bytes": 134450,
+      "url": "http://localhost:3000/appliances",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Hộp thông báo trạng thái xuyên vai trò",
+      "file": "screenshots/desktop/H4-09b_notifications_web.png",
+      "bytes": 159047,
+      "url": "http://localhost:3000/bookings",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Responsive 390x844 — Khách hàng",
+      "file": "screenshots/responsive/AppendixC_responsive_390x844_customer.png",
+      "bytes": 70619,
+      "url": "http://localhost:3000/bookings",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Hàng chờ hồ sơ dịch vụ trên Cổng tổ chức",
+      "file": "screenshots/desktop/H4-02a_org_operations_queue.png",
+      "bytes": 246752,
+      "url": "http://localhost:3000/org/operations",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Bảng điều phối & lịch trực kỹ thuật viên",
+      "file": "screenshots/desktop/H4-02b_org_dispatch_board.png",
+      "bytes": 110776,
+      "url": "http://localhost:3000/org/dispatch",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Ngăn lập báo giá trực tuyến trên Cổng tổ chức",
+      "file": "screenshots/desktop/H4-02c_org_quotation_create.png",
+      "bytes": 121741,
+      "url": "http://localhost:3000/org/operations/c4e3305c-3d25-461a-bfc9-28afacb2103a",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Quản lý đơn hàng & đổi trả của Tổ chức",
+      "file": "screenshots/desktop/H4-04f_org_order_return.png",
+      "bytes": 216008,
+      "url": "http://localhost:3000/org/commerce?tab=orders",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Responsive 390x844 — Tổ chức",
+      "file": "screenshots/responsive/AppendixC_responsive_390x844_org.png",
+      "bytes": 70840,
+      "url": "http://localhost:3000/org/operations",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Danh sách ca làm việc của Kỹ thuật viên",
+      "file": "screenshots/desktop/H4-03a_tech_jobs_list.png",
+      "bytes": 109134,
+      "url": "http://localhost:3000/technician",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Chi tiết ca thi công của Kỹ thuật viên",
+      "file": "screenshots/desktop/H4-03b_tech_job_detail.png",
+      "bytes": 26822,
+      "url": "http://localhost:3000/technician/jobs/ca985789-9953-43ad-9473-f53551954b89",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Responsive 390x844 — Kỹ thuật viên",
+      "file": "screenshots/responsive/AppendixC_responsive_390x844_tech.png",
+      "bytes": 61816,
+      "url": "http://localhost:3000/technician",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Quản trị & xử lý tranh chấp (Admin Portal)",
+      "file": "screenshots/desktop/H4-08_admin_disputes.png",
+      "bytes": 87743,
+      "url": "http://localhost:3000/admin/disputes",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    },
+    {
+      "label": "Responsive 390x844 — Quản trị viên",
+      "file": "screenshots/responsive/AppendixC_responsive_390x844_admin.png",
+      "bytes": 46088,
+      "url": "http://localhost:3000/admin/disputes",
+      "rawEnumFound": null,
+      "isoTimestampFound": null,
+      "clean": true
+    }
+  ]
+}
