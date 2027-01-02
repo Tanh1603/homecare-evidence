@@ -60,6 +60,24 @@
   - Customer (`7/7 PASS`): `ai-assistant.yaml` (đã sửa placeholder thành `"Mô tả thiết bị, mã lỗi hoặc đính kèm ảnh..."`), `booking-without-device.yaml`, `booking-service.yaml`, `checkout-product.yaml`, `checkout-installation.yaml`, `accept-booking.yaml`, `review-service.yaml`.
   - Technician (`3/3 PASS`): `accept-job.yaml`, `start-job.yaml`, `complete-job.yaml`.
   - Lưu ý Windows: truyền `-e EVIDENCE_DIR=build/maestro-ev` (đường dẫn tương đối dấu `/`) để `takeScreenshot` hoạt động ổn định.
+- **QA56:** Bộ Maestro Android `10/10 PASS` (tách biệt với số ca `J01–J20` và unit test; chưa chạy lại script orchestrator QA56 đầy đủ 56 ca).
+- **Load test live trên `k3d-homecare` (2026-12-29, port-forward `18080`, warm-up `5 VUs × 2s` + 3 bậc × `10s`, kết quả lưu tại `docs/QA/results/load-test-k3d-2026-12-29.json`):**
+  - `10 VUs`: `117 req`, `9.92 RPS`, `p50=481.07 ms`, `p95=2854.74 ms`, `p99=3153.74 ms`, `err=0.0%`
+  - `25 VUs`: `176 req`, `15.67 RPS`, `p50=429.84 ms`, `p95=6180.70 ms`, `p99=7330.79 ms`, `err=21.02%`
+  - `50 VUs`: `1299 req`, `125.96 RPS`, `p50=237.79 ms`, `p95=2185.05 ms`, `p99=2601.74 ms`, `err=84.37%` (do nghẽn port-forward đơn lẻ + giới hạn tốc độ Gateway; cần đối chiếu thêm qua Grafana Cloud / Ingress trực tiếp)
+  - **HPA scale-out thực tế trên `k3d-homecare`:** trước tải `gateway-service` `cpu: 7%/70%` (`2/2` replicas) → cuối tải tăng vọt **`cpu: 101%/70%`** → trong pha cooldown HPA **tự động mở rộng từ `2` lên `3` pod Ready** (`gateway-service-678b694b45-pkqwb`, `cpu: 10%/70%`).
+- **Xác minh live qua `ngrok` (`quantal-namely-lulu.ngrok-free.dev -> 18080`):**
+  - `GET /api/v1/payments/vnpay/ipn` (hash giả): trả **`200 {"RspCode":"97","Message":"Invalid Checksum"}`** — xác nhận tunnel thông tuyến tới `commerce-service` và từ chối chữ ký sai đúng chuẩn.
+- **Xác minh live `J11` P0.2 (danh sách merchant có sản phẩm AC lắp đặt):**
+  - `d7dfe91d-...`: `AC_REPAIR_INSTALL=2`, `WATER_PURIFIER_SERVICE=0`
+  - `957d5ea6-...`: `AC_REPAIR_INSTALL=2`, `WATER_PURIFIER_SERVICE=0`
+  - `74dd6bdc-...`: `AC_REPAIR_INSTALL=0`, `WATER_PURIFIER_SERVICE=3`
+- **Xác minh live `J20` optimistic lock:** `PATCH /api/v1/cart/items/{id}` với `expectedVersion=999999` (current=`21`) trả **`409 CART_VERSION_CONFLICT`**.
+- **Baseline lịch sử (2026-12-21, DEV local `8080`):** `docs/QA/results/load-test-2026-12-21.json` (`10 VUs: 170.42 RPS, p95 121.12ms`, `25 VUs: 201.88 RPS, p95 404.18ms`, `50 VUs: 191.20 RPS, p95 848.54ms`, `0% errors`).
+- **Maestro E2E trên `emulator-5554` (`Medium_Phone_API_37.0`, Maestro `2.14.0`, lưu tại `docs/QA/results/maestro-run-2026-12-29.json`):** **`10/10 PASS`**
+  - Customer (`7/7 PASS`): `ai-assistant.yaml` (đã sửa placeholder thành `"Mô tả thiết bị, mã lỗi hoặc đính kèm ảnh..."`), `booking-without-device.yaml`, `booking-service.yaml`, `checkout-product.yaml`, `checkout-installation.yaml`, `accept-booking.yaml`, `review-service.yaml`.
+  - Technician (`3/3 PASS`): `accept-job.yaml`, `start-job.yaml`, `complete-job.yaml`.
+  - Lưu ý Windows: truyền `-e EVIDENCE_DIR=build/maestro-ev` (đường dẫn tương đối dấu `/`) để `takeScreenshot` hoạt động ổn định.
 - **Seed chuẩn hóa `2.3.0` (`homecare-api#64` hợp nhất vào `#65`, chạy non-destructive ngày 30/12/2026):** `16` danh mục, `6` tổ chức, `12` KTV, **`80` gói dịch vụ công khai**, **`197` sản phẩm** (`37` tạo mới, **`imageCoveragePct=100.0%`**), `18` hộ gia đình, `68` thiết bị (`496` HTTP requests, `386.9s`, exit `0`; `validate_catalog.py` PASS, `45/45` `seed/tests` PASS).
 - **QA56 Orchestrator đầy đủ (`docs/QA/results/2026-12-30_qa56/`, `663.81s`, `126` file minh chứng):** **`52/56 PASS` (`92.9%` tổng thể, `100%` trên 52 ca tự động đạt/không đạt), `0 FAIL`, `0 BLOCKED` (đã chạy live `QA23` Org resume `200 IN_PROGRESS` và `QA24` Tech RBAC `403 RESOURCE_FORBIDDEN` trên booking `274bb993-...`), `4 NEEDS_REVIEW` (`QA34`, `QA42`, `QA43` TalkBack, `QA44` FCM push nền), `0 NOT_RUN`**. (Tách biệt hoàn toàn với `J01–J20` và unit test.)
 
