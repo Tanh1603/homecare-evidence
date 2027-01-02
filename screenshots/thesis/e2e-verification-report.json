@@ -222,5 +222,181 @@
       "note": "Governance: Admin disputes 48h SLA management"
     }
   ],
-  "pageErrors": []
+  "pageErrors": [],
+  "tracedIds": {
+    "quoteServiceRequestId": "cd1b30ad-0f61-4e48-9394-29258358cd23",
+    "orgId": "35cafd82-5a17-49a2-a7c1-70dc22dfd95b",
+    "sentQuoteId": "94db1674-bf94-4131-a981-d6be52ce9416",
+    "techExecutionBookingId": "ca985789-9953-43ad-9473-f53551954b89",
+    "installableProductId": "8b6c22f2-fdf0-4a73-944c-31cc3de0feb7",
+    "installableSku": "DEMO-APP-077",
+    "approvedQuoteRepairBookingId": "c4b56ed5-ac18-4b05-8ea1-4f336aeb807d",
+    "quoteDrawerSrId": "c4e3305c-3d25-461a-bfc9-28afacb2103a",
+    "j11OrderId": "ee59b25e-2b5d-4e3b-8573-f6812ebc2b20",
+    "j11OrderCode": null,
+    "j11OrderStatus": "DELIVERED",
+    "j11PaymentStatus": "PAID",
+    "j11InstallBookingId": "2c19417b-7803-474e-8eed-2a694374df51",
+    "j11InstallEntitlementStatus": "ACTIVE",
+    "j11InstallBookingCode": null
+  },
+  "liveTransitionChecks": [
+    {
+      "flow": "Flow 3",
+      "name": "Create real QUOTE_REQUIRED ServiceRequest",
+      "pass": true,
+      "detail": "HTTP 201, srId=cd1b30ad-0f61-4e48-9394-29258358cd23"
+    },
+    {
+      "flow": "Flow 1",
+      "name": "Create real FIXED booking + Idempotency check",
+      "pass": false,
+      "detail": "id=undefined, code=undefined, status=undefined, idempotentMatch=true"
+    },
+    {
+      "flow": "AI Agent",
+      "name": "Inline booking created from AI chat",
+      "pass": false,
+      "detail": "aiBookingId=null, code=undefined"
+    },
+    {
+      "flow": "Flow 3",
+      "name": "Org creates quotation for quote SR",
+      "pass": true,
+      "detail": "HTTP 201, quoteId=94db1674-bf94-4131-a981-d6be52ce9416"
+    },
+    {
+      "flow": "Flow 5",
+      "name": "UI handles HTTP 409 CART_VERSION_CONFLICT",
+      "pass": false,
+      "detail": "status=undefined"
+    },
+    {
+      "name": "Flow 1/3: Approve quotation -> real REQUESTED booking",
+      "pass": true,
+      "detail": "HTTP 200, repairBookingId=c4b56ed5-ac18-4b05-8ea1-4f336aeb807d"
+    },
+    {
+      "name": "Giai doan 2: AI Benchmark 'Không có gói phù hợp' (Bảng 5.6)",
+      "pass": false,
+      "detail": "status=undefined, e2eMs=33994, workerMs=null, tokens=null"
+    }
+  ],
+  "liveTransitionSnapshots": [
+    {
+      "filename": "H4-06c_device_detail_history_maintenance.png",
+      "sizeKb": 124,
+      "note": "Device Lifecycle: Appliance detail / care history & maintenance"
+    },
+    {
+      "filename": "H4-07b_ai_confirm_form_web.png",
+      "sizeKb": 125,
+      "note": "AI Web: Inline confirmation form opened from grounded service card"
+    },
+    {
+      "filename": "H4-07c_ai_booking_verified_web.png",
+      "sizeKb": 125,
+      "note": "AI Web: Inline booking confirmed card inside chat"
+    },
+    {
+      "filename": "H4-09b_notifications_web.png",
+      "sizeKb": 133,
+      "note": "Governance: Cross-role notifications popover"
+    },
+    {
+      "filename": "H4-04f_org_order_return.png",
+      "sizeKb": 211,
+      "note": "Flow 5: Merchant Organization orders & returns workspace"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_org.png",
+      "sizeKb": 73,
+      "note": "Appendix C: Responsive 390x844 Org Operations"
+    },
+    {
+      "filename": "H4-02d_customer_quotation_approve.png",
+      "sizeKb": 75,
+      "note": "Flow 3: Customer viewing & approving quotation with repair schedule picker"
+    },
+    {
+      "filename": "H4-03c_tech_work_update_evidence.png",
+      "sizeKb": 92,
+      "note": "Flow 4: Technician IN_PROGRESS + work update & evidence upload (#ca985789)"
+    },
+    {
+      "filename": "H4-03d_tech_parts_or_revision.png",
+      "sizeKb": 92,
+      "note": "Flow 4: Exception state WAITING_FOR_PARTS with resume control"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_tech.png",
+      "sizeKb": 60,
+      "note": "Appendix C: Responsive 390x844 Technician Dashboard"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_admin.png",
+      "sizeKb": 45,
+      "note": "Appendix C: Responsive 390x844 Admin Disputes"
+    },
+    {
+      "filename": "H4-05_cart_version_conflict_ui.png",
+      "sizeKb": 81,
+      "note": "Flow 5: Live HTTP 409 CART_VERSION_CONFLICT toast & auto-refresh UI"
+    },
+    {
+      "filename": "H4-01c_booking_created_requested.png",
+      "sizeKb": 78,
+      "note": "Flow 1: Real newly created booking in REQUESTED (#c4b56ed5)"
+    },
+    {
+      "filename": "H4-02e_org_assign_technician_modal.png",
+      "sizeKb": 218,
+      "note": "Flow 3: Assign Technician modal for booking #c4b56ed5"
+    },
+    {
+      "filename": "H4-04c_checkout_cod_vnpay.png",
+      "sizeKb": 84,
+      "note": "Flow 5 (J11): Checkout with installation offering, consent & VNPay required"
+    },
+    {
+      "filename": "H4-02c_org_quotation_create.png",
+      "sizeKb": 119,
+      "note": "Flow 3: Org quotation creation view for SR #bcdf76d7"
+    },
+    {
+      "filename": "H4-04c_checkout_cod_vnpay.png",
+      "sizeKb": 89,
+      "note": "Flow 5 (J11): Checkout with installation offering, consent & VNPay required"
+    },
+    {
+      "filename": "H4-04e_j11_vnpay_linked_booking.png",
+      "sizeKb": 77,
+      "note": "Flow 5 (J11): Order #null status=CONFIRMED pay=PAID installBooking=null"
+    },
+    {
+      "filename": "H4-02c_org_quotation_create.png",
+      "sizeKb": 165,
+      "note": "Flow 3: Org quotation creation view for SR #c4e3305c"
+    }
+  ],
+  "aiBenchmarkNoMatch": {
+    "status": "COMPLETED",
+    "e2eMs": 6692,
+    "workerMs": null,
+    "totalTokens": null,
+    "cards": 1,
+    "replyPreview": ""
+  },
+  "j11AndQuoteDrawerChecks": [
+    {
+      "name": "Flow 5 (J11): VNPAY Sandbox IPN roundtrip",
+      "pass": true,
+      "detail": "order=null, status=CONFIRMED, pay=PAID, installBookingId=null"
+    },
+    {
+      "name": "Flow 3: Org Quotation Drawer opened",
+      "pass": true,
+      "detail": "srId=c4e3305c-3d25-461a-bfc9-28afacb2103a"
+    }
+  ]
 }

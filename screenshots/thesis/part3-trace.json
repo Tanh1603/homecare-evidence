@@ -1,0 +1,36 @@
+{
+  "timestamp": "2027-01-02T11:33:18.711Z",
+  "ids": {
+    "approvedQuoteRepairBookingId": "c4b56ed5-ac18-4b05-8ea1-4f336aeb807d"
+  },
+  "aiBenchmarkNoMatch": {
+    "e2eMs": 33994,
+    "workerMs": null,
+    "totalTokens": null,
+    "replyPreview": ""
+  },
+  "checks": [
+    {
+      "name": "Flow 1/3: Approve quotation -> real REQUESTED booking",
+      "pass": true,
+      "detail": "HTTP 200, repairBookingId=c4b56ed5-ac18-4b05-8ea1-4f336aeb807d"
+    },
+    {
+      "name": "Giai doan 2: AI Benchmark 'Không có gói phù hợp' (Bảng 5.6)",
+      "pass": false,
+      "detail": "status=undefined, e2eMs=33994, workerMs=null, tokens=null"
+    }
+  ],
+  "snapshots": [
+    {
+      "filename": "H4-01c_booking_created_requested.png",
+      "sizeKb": 78,
+      "note": "Flow 1: Real newly created booking in REQUESTED (#c4b56ed5)"
+    },
+    {
+      "filename": "H4-02e_org_assign_technician_modal.png",
+      "sizeKb": 218,
+      "note": "Flow 3: Assign Technician modal for booking #c4b56ed5"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "part": "part1_service_tech_ai_resp",
+  "timestamp": "2027-01-02T11:24:27.699Z",
+  "ids": {
+    "quoteServiceRequestId": "cd1b30ad-0f61-4e48-9394-29258358cd23",
+    "orgId": "35cafd82-5a17-49a2-a7c1-70dc22dfd95b",
+    "sentQuoteId": "94db1674-bf94-4131-a981-d6be52ce9416",
+    "techExecutionBookingId": "ca985789-9953-43ad-9473-f53551954b89"
+  },
+  "checks": [
+    {
+      "flow": "Flow 3",
+      "name": "Create real QUOTE_REQUIRED ServiceRequest",
+      "pass": true,
+      "detail": "HTTP 201, srId=cd1b30ad-0f61-4e48-9394-29258358cd23"
+    },
+    {
+      "flow": "Flow 1",
+      "name": "Create real FIXED booking + Idempotency check",
+      "pass": false,
+      "detail": "id=undefined, code=undefined, status=undefined, idempotentMatch=true"
+    },
+    {
+      "flow": "AI Agent",
+      "name": "Inline booking created from AI chat",
+      "pass": false,
+      "detail": "aiBookingId=null, code=undefined"
+    },
+    {
+      "flow": "Flow 3",
+      "name": "Org creates quotation for quote SR",
+      "pass": true,
+      "detail": "HTTP 201, quoteId=94db1674-bf94-4131-a981-d6be52ce9416"
+    }
+  ],
+  "snapshots": [
+    {
+      "filename": "H4-06c_device_detail_history_maintenance.png",
+      "sizeKb": 124,
+      "note": "Device Lifecycle: Appliance detail / care history & maintenance"
+    },
+    {
+      "filename": "H4-07b_ai_confirm_form_web.png",
+      "sizeKb": 125,
+      "note": "AI Web: Inline confirmation form opened from grounded service card"
+    },
+    {
+      "filename": "H4-07c_ai_booking_verified_web.png",
+      "sizeKb": 125,
+      "note": "AI Web: Inline booking confirmed card inside chat"
+    },
+    {
+      "filename": "H4-09b_notifications_web.png",
+      "sizeKb": 133,
+      "note": "Governance: Cross-role notifications popover"
+    },
+    {
+      "filename": "H4-04f_org_order_return.png",
+      "sizeKb": 211,
+      "note": "Flow 5: Merchant Organization orders & returns workspace"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_org.png",
+      "sizeKb": 73,
+      "note": "Appendix C: Responsive 390x844 Org Operations"
+    },
+    {
+      "filename": "H4-02d_customer_quotation_approve.png",
+      "sizeKb": 75,
+      "note": "Flow 3: Customer viewing & approving quotation with repair schedule picker"
+    },
+    {
+      "filename": "H4-03c_tech_work_update_evidence.png",
+      "sizeKb": 92,
+      "note": "Flow 4: Technician IN_PROGRESS + work update & evidence upload (#ca985789)"
+    },
+    {
+      "filename": "H4-03d_tech_parts_or_revision.png",
+      "sizeKb": 92,
+      "note": "Flow 4: Exception state WAITING_FOR_PARTS with resume control"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_tech.png",
+      "sizeKb": 60,
+      "note": "Appendix C: Responsive 390x844 Technician Dashboard"
+    },
+    {
+      "filename": "AppendixC_responsive_390x844_admin.png",
+      "sizeKb": 45,
+      "note": "Appendix C: Responsive 390x844 Admin Disputes"
+    }
+  ]
+}
